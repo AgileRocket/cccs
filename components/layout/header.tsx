@@ -16,9 +16,9 @@ export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border/40">
-      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-20 items-center justify-between">
+    <header className="fixed top-0 left-0 right-0 z-50">
+      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-4">
+        <div className="flex h-20 items-center justify-between bg-white/90 backdrop-blur-md rounded-2xl shadow-lg px-6 border border-border/20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3">
             <Image
@@ -85,7 +85,7 @@ export function Header() {
 
       {/* Mobile menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-border bg-white/95 backdrop-blur-md">
+        <div className="lg:hidden mt-2 mx-4 bg-white/95 backdrop-blur-md rounded-2xl shadow-lg border border-border/20">
           <div className="space-y-1 px-4 pb-3 pt-2">
             {navigation.map((item) => (
               <Link
