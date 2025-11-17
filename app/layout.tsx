@@ -24,7 +24,7 @@ export default function RootLayout({
         className={`${inter.variable} ${poppins.variable} ${dmSans.variable} ${geistMono.variable} antialiased font-[family-name:var(--font-inter)]`}
       >
         <Header />
-        <main className="pt-16 min-h-screen">{children}</main>
+        <main className="pt-20 min-h-screen">{children}</main>
         <Footer />
       </body>
     </html>
