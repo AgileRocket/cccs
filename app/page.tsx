@@ -9,7 +9,7 @@ export default function Home() {
       {/* Hero Section with Video Background */}
       <HeroSection
         backgroundVideo="/home/hero_vid_compressed.mp4"
-        className="min-h-[80vh]"
+        className="min-h-[100vh] -mt-28"
       >
         <div className="container mx-auto px-4 py-32">
           <div className="max-w-4xl mx-auto text-white">
