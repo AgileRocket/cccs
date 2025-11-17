@@ -22,10 +22,10 @@ export function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3">
             <Image
-              src="/cccs-logo.svg"
+              src="/ccs_logo.png"
               alt="CCCS Warriors Shield"
-              width={50}
-              height={50}
+              width={60}
+              height={60}
               priority
             />
             <div className="flex flex-col">
