@@ -7,10 +7,9 @@ import { Menu, X } from "lucide-react";
 const navigation = [
   { name: "Home", href: "/" },
   { name: "About", href: "/about" },
-  { name: "Academics", href: "/academics" },
-  { name: "Athletics", href: "/athletics" },
+  { name: "Schools", href: "/schools" },
   { name: "Admissions", href: "/admissions" },
-  { name: "News", href: "/news" },
+  { name: "Resources", href: "/resources" },
   { name: "Contact", href: "/contact" },
 ];
 

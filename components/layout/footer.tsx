@@ -5,16 +5,15 @@ const footerNavigation = {
   main: [
     { name: "Home", href: "/" },
     { name: "About", href: "/about" },
-    { name: "Academics", href: "/academics" },
-    { name: "Athletics", href: "/athletics" },
+    { name: "Schools", href: "/schools" },
     { name: "Admissions", href: "/admissions" },
-    { name: "News", href: "/news" },
     { name: "Contact", href: "/contact" },
+    { name: "Careers", href: "/careers" },
   ],
   contact: [
-    { icon: Phone, text: "(555) 123-4567", href: "tel:5551234567" },
-    { icon: Mail, text: "info@cccswarriors.org", href: "mailto:info@cccswarriors.org" },
-    { icon: MapPin, text: "123 Warriors Way, City, ST 12345", href: "#" },
+    { icon: Phone, text: "(520) 731-2100", href: "tel:5207312100" },
+    { icon: Mail, text: "office@cccswarriors.org", href: "mailto:office@cccswarriors.org" },
+    { icon: MapPin, text: "8725 E Speedway Blvd, Tucson, AZ 85710", href: "https://maps.google.com/?q=8725+E+Speedway+Blvd+Tucson+AZ+85710" },
   ],
 };
 
