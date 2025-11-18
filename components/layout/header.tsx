@@ -51,7 +51,9 @@ export function Header() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
-      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-4">
+      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-4 relative">
+        {/* Blur overlay extending behind entire header - constrained to container */}
+        <div className="absolute inset-x-4 sm:inset-x-6 lg:inset-x-8 top-0 h-24 backdrop-blur-md" />
         <div className="flex h-20 items-center justify-between bg-white/90 backdrop-blur-md rounded-2xl shadow-lg px-6 border border-border/20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 sm:gap-3">
