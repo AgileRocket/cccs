@@ -43,10 +43,10 @@ export function Footer() {
               />
             </Link>
             <div className="mb-4">
-              <h3 className="text-xl font-heading font-bold text-cccs-purple-primary mb-1">
-                CALVARY CHRISTIAN SCHOOL
+              <h3 className="uppercase text-cccs-purple-primary mb-1" style={{ fontFamily: 'var(--font-anton)', fontSize: '18px', letterSpacing: '0.05em', lineHeight: '1em', fontWeight: 400 }}>
+                Calvary Christian School
               </h3>
-              <p className="text-xs text-gray-600 uppercase tracking-wide">
+              <p className="font-heading font-normal uppercase text-gray-600" style={{ fontSize: '11px', letterSpacing: '-0.03em', lineHeight: '1em' }}>
                 Love God • Love People • Love Out Loud
               </p>
             </div>
