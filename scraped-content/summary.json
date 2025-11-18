@@ -1,0 +1,15 @@
+{
+  "scrapedAt": "2025-11-17T22:54:31.898Z",
+  "totalPages": 1,
+  "successfulPages": 1,
+  "pages": [
+    {
+      "name": "home",
+      "url": "https://cccswarriors.org",
+      "headings": 5,
+      "paragraphs": 30,
+      "images": 16,
+      "links": 25
+    }
+  ]
+}

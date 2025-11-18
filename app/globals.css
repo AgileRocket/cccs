@@ -4,9 +4,26 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  /* CCCS Brand Colors */
+  --color-cccs-purple-primary: #43274A;
+  --color-cccs-purple-accent: #AC49C4;
+  --color-cccs-purple-light: #FDF7FF;
+  --color-cccs-gray-dark: #3E3E40;
+
+  /* Font Families */
+  --font-family-primary: var(--font-inter);
+  --font-family-heading: var(--font-poppins);
+  --font-family-accent: var(--font-dm-sans);
+  --font-family-condensed: var(--font-anton);
+
+  /* CCCS Breakpoints */
+  --breakpoint-cccs-tablet: 810px;
+  --breakpoint-cccs-desktop: 1200px;
+
+  /* Shadcn UI Theme Variables */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-inter);
   --font-mono: var(--font-geist-mono);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -51,18 +68,23 @@
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
+
+  /* CCCS Purple as primary color */
+  --primary: oklch(0.35 0.08 310); /* #43274A converted to OKLCH */
   --primary-foreground: oklch(0.985 0 0);
+
+  /* CCCS Accent Purple as accent */
+  --accent: oklch(0.65 0.18 310); /* #AC49C4 converted to OKLCH */
+  --accent-foreground: oklch(0.985 0 0);
+
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
   --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
   --destructive: oklch(0.577 0.245 27.325);
   --border: oklch(0.922 0 0);
   --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --ring: oklch(0.65 0.18 310); /* Match accent */
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -70,7 +92,7 @@
   --chart-5: oklch(0.769 0.188 70.08);
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary: oklch(0.35 0.08 310);
   --sidebar-primary-foreground: oklch(0.985 0 0);
   --sidebar-accent: oklch(0.97 0 0);
   --sidebar-accent-foreground: oklch(0.205 0 0);
@@ -118,5 +140,16 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
   }
 }
