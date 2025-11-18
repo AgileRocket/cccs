@@ -8,7 +8,6 @@ const footerNavigation = {
     { name: "Schools", href: "/schools" },
     { name: "Admissions", href: "/admissions" },
     { name: "Contact", href: "/contact" },
-    { name: "Careers", href: "/careers" },
   ],
   contact: [
     { icon: Phone, text: "(520) 731-2100", href: "tel:5207312100" },
@@ -26,9 +25,14 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           {/* Brand */}
           <div>
-            <h3 className="text-2xl font-heading font-bold mb-4">CCCS Warriors</h3>
-            <p className="text-sm text-white/80">
+            <h3 className="text-2xl font-heading font-bold mb-4">
+              Calvary Christian School
+            </h3>
+            <p className="text-sm text-white/80 mb-2">
               Excellence in Christian Education
+            </p>
+            <p className="text-sm text-white/70 italic">
+              Love God • Love People • Love Out Loud
             </p>
           </div>
 
