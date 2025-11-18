@@ -31,11 +31,16 @@ export default function Home() {
         <div className="relative py-20 bg-white overflow-hidden">
           {/* Animated squares background */}
           <div className="absolute inset-0 pointer-events-none">
-            <div className="absolute w-20 h-20 bg-cccs-purple-primary/10 rounded-lg animate-[float_20s_ease-in-out_infinite]" style={{ top: '10%', left: '5%' }} />
-            <div className="absolute w-16 h-16 bg-cccs-purple-accent/10 rounded-lg animate-[float_25s_ease-in-out_infinite_2s]" style={{ top: '60%', left: '10%' }} />
-            <div className="absolute w-24 h-24 bg-cccs-purple-primary/10 rounded-lg animate-[float_30s_ease-in-out_infinite_4s]" style={{ top: '30%', right: '8%' }} />
-            <div className="absolute w-14 h-14 bg-cccs-purple-accent/10 rounded-lg animate-[float_22s_ease-in-out_infinite_1s]" style={{ top: '75%', right: '15%' }} />
-            <div className="absolute w-18 h-18 bg-cccs-purple-primary/10 rounded-lg animate-[float_28s_ease-in-out_infinite_3s]" style={{ top: '45%', left: '50%' }} />
+            <div className="absolute w-12 h-12 bg-cccs-purple-primary/10 rounded-lg animate-[float1_18s_ease-in-out_infinite]" style={{ top: '8%', left: '3%' }} />
+            <div className="absolute w-10 h-10 bg-cccs-purple-accent/10 rounded-lg animate-[float2_22s_ease-in-out_infinite_1s]" style={{ top: '15%', left: '15%' }} />
+            <div className="absolute w-14 h-14 bg-cccs-purple-primary/8 rounded-lg animate-[float3_26s_ease-in-out_infinite_3s]" style={{ top: '65%', left: '8%' }} />
+            <div className="absolute w-8 h-8 bg-cccs-purple-accent/12 rounded-lg animate-[float4_20s_ease-in-out_infinite_2s]" style={{ top: '82%', left: '12%' }} />
+            <div className="absolute w-16 h-16 bg-cccs-purple-primary/10 rounded-lg animate-[float5_24s_ease-in-out_infinite_4s]" style={{ top: '25%', right: '5%' }} />
+            <div className="absolute w-11 h-11 bg-cccs-purple-accent/10 rounded-lg animate-[float1_28s_ease-in-out_infinite_2.5s]" style={{ top: '50%', right: '12%' }} />
+            <div className="absolute w-9 h-9 bg-cccs-purple-primary/12 rounded-lg animate-[float2_19s_ease-in-out_infinite_1.5s]" style={{ top: '78%', right: '18%' }} />
+            <div className="absolute w-13 h-13 bg-cccs-purple-accent/8 rounded-lg animate-[float3_25s_ease-in-out_infinite_3.5s]" style={{ top: '35%', left: '45%' }} />
+            <div className="absolute w-10 h-10 bg-cccs-purple-primary/10 rounded-lg animate-[float4_21s_ease-in-out_infinite_0.5s]" style={{ top: '58%', left: '55%' }} />
+            <div className="absolute w-12 h-12 bg-cccs-purple-accent/10 rounded-lg animate-[float5_23s_ease-in-out_infinite_2.8s]" style={{ top: '10%', right: '25%' }} />
           </div>
 
           <div className="container mx-auto px-4 relative z-10">
