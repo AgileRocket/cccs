@@ -237,3 +237,32 @@
     transform: translate(-35px, -22px) rotate(-16deg);
   }
 }
+
+/* Respect user motion preferences for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  @keyframes float1 {
+    0%, 100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+  }
+  @keyframes float2 {
+    0%, 100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+  }
+  @keyframes float3 {
+    0%, 100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+  }
+  @keyframes float4 {
+    0%, 100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+  }
+  @keyframes float5 {
+    0%, 100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+  }
+}

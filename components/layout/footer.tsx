@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, Phone, MapPin, Facebook, Instagram } from "lucide-react";
+import { Facebook, Instagram } from "lucide-react";
 
 const footerNavigation = {
   extraLinks: [
@@ -138,17 +138,24 @@ export function Footer() {
             <p>
               © {currentYear} Calvary Christian School. All rights reserved.
             </p>
-            <div className="flex items-center gap-2">
+            <a
+              href="https://agilerocket.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 hover:underline hover:decoration-white/40 hover:underline-offset-4 transition-all"
+            >
               <span>Powered By</span>
-              <a
-                href="https://agilerocket.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold text-white hover:text-cccs-purple-accent transition-colors"
-              >
-                AGILEROCKET
-              </a>
-            </div>
+              <Image
+                src="/AgileRocket_Logo.png"
+                alt="AgileRocket"
+                width={24}
+                height={24}
+                className="w-6 h-6"
+              />
+              <span className="font-semibold text-white">
+                AGILE<span className="text-orange-500">ROCKET</span>
+              </span>
+            </a>
           </div>
         </div>
       </div>

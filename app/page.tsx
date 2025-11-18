@@ -68,6 +68,8 @@ export default function Home() {
                       controls
                       poster="/videos/mission-poster.jpg"
                       className="w-full h-full"
+                      aria-label="School mission statement video"
+                      preload="metadata"
                     >
                       <source src="/videos/mission_compressed.mp4" type="video/mp4" />
                       Your browser does not support the video tag.
