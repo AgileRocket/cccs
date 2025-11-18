@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { SchoolHero } from "@/components/school/school-hero";
+import { SchoolWelcome } from "@/components/school/school-welcome";
 import { PhotoTickerSection } from "@/components/school/photo-ticker-section";
 import { FeatureGrid } from "@/components/school/feature-grid";
 import { CurriculumGrid } from "@/components/school/curriculum-grid";
@@ -29,17 +30,13 @@ export default function ElementaryPage() {
         posterSrc={data.hero.posterSrc}
       />
 
-      {/* Overview */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto">
-            <SectionHeading centered>{data.overview.heading}</SectionHeading>
-            <p className="text-xl text-center text-muted-foreground leading-relaxed mb-8">
-              {data.overview.content}
-            </p>
-          </div>
-        </div>
-      </section>
+      {/* Welcome Section - Video + Text */}
+      {data.welcome && (
+        <SchoolWelcome
+          videoSrc={data.welcome.videoSrc}
+          paragraphs={data.welcome.paragraphs}
+        />
+      )}
 
       {/* Photo Ticker Row 1 */}
       <PhotoTickerSection imageSets={[photos.tickerRows[0]]} />
