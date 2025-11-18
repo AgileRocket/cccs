@@ -48,14 +48,11 @@ export default function Home() {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 {/* Text Content - Left Side */}
                 <div className="space-y-6">
-                  <h2 className="text-4xl md:text-5xl font-heading font-bold text-cccs-purple-primary">
-                    Our Mission
+                  <h2 className="text-4xl md:text-5xl font-heading font-bold text-cccs-purple-primary uppercase tracking-tight">
+                    Mission
                   </h2>
                   <p className="text-lg text-gray-700 leading-relaxed">
-                    At Calvary Christian School, we are committed to providing an exceptional Christ-centered education that nurtures spiritual growth, academic excellence, and character development. We partner with families to equip students to love God, love people, and love out loud in every aspect of their lives.
-                  </p>
-                  <p className="text-lg text-gray-700 leading-relaxed">
-                    Through our devotional, relational, missional, and reproducible approach, we prepare students to make a lasting impact for Christ in their communities and beyond.
+                    Because Jesus is real, we are a family of faith, fully engaged, allowing the Spirit to transform our students through learning that is Godly, relational, and reproducible.
                   </p>
                 </div>
 
