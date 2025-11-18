@@ -16,7 +16,7 @@ export function SchoolHero({
   posterSrc,
 }: SchoolHeroProps) {
   return (
-    <section className="relative h-[60vh] overflow-hidden">
+    <section className="relative h-[60vh] overflow-hidden -mt-28">
       <video
         autoPlay
         loop
