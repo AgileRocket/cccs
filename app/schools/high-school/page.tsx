@@ -30,9 +30,6 @@ export default function HighSchoolPage() {
         posterSrc={data.hero.posterSrc}
       />
 
-      {/* Photo Ticker Row 1 */}
-      <PhotoTickerSection imageSets={[photos.tickerRows[0]]} />
-
       {/* Overview */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
@@ -44,6 +41,9 @@ export default function HighSchoolPage() {
           </div>
         </div>
       </section>
+
+      {/* Photo Ticker Row 1 */}
+      <PhotoTickerSection imageSets={[photos.tickerRows[0]]} />
 
       {/* Key Features */}
       <FeatureGrid
