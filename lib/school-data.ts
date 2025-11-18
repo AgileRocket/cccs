@@ -49,6 +49,12 @@ export interface SchoolPageData {
     paragraphs: string[];
   };
 
+  // Goals Section
+  goals?: {
+    items: { text: string }[];
+    images: string[];
+  };
+
   // Overview Section
   overview: {
     heading: string;
@@ -97,6 +103,26 @@ export const elementaryData: SchoolPageData = {
     paragraphs: [
       "Welcome to CCS, where we partner with families to nurture a lifelong love for Jesus in every child. From Kindergarten through 6th grade, our mission is to plant seeds of faith and cultivate a strong foundation in God's Word. In the early years, we focus on teaching children about the love and joy of life in Christ, creating an environment where they can grow spiritually, academically, and socially. Through intentional discipleship, we help them develop kind hearts, godly character, and a readiness for life guided by biblical principles.",
       "As students mature, we continue to teach, train, and encourage them to make Christ-centered choices. By fostering accountability and a love for God, we prepare our children to embrace the challenges of middle school and beyond as confident disciples of Jesus. At CCS, every step of our program is designed to help your child flourish in their faith and their future. We look forward to partnering with your family on this incredible journey!",
+    ],
+  },
+
+  goals: {
+    items: [
+      { text: "Loving Jesus" },
+      { text: "Learning the Bible" },
+      { text: "Kind Hearts" },
+      { text: "Spiritual Growth" },
+      { text: "Making Good Choices" },
+      { text: "Helping Others" },
+      { text: "Following God's Path" },
+      { text: "Building Strong Faith" },
+    ],
+    images: [
+      "/Schools/Elementary/Calvary Website Photos Mar 2023/calvary-033.jpg",
+      "/Schools/Elementary/Calvary Website Photos Mar 2023/calvary-027.jpg",
+      "/Schools/Elementary/Calvary Website Photos Mar 2023/calvary-026.jpg",
+      "/Schools/Elementary/Calvary Website Photos Mar 2023/calvary-032.jpg",
+      "/Schools/Elementary/Calvary Website Photos Mar 2023/calvary-018.jpg",
     ],
   },
 

@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { SchoolHero } from "@/components/school/school-hero";
 import { SchoolWelcome } from "@/components/school/school-welcome";
+import { SchoolGoals } from "@/components/school/school-goals";
 import { PhotoTickerSection } from "@/components/school/photo-ticker-section";
 import { FeatureGrid } from "@/components/school/feature-grid";
 import { CurriculumGrid } from "@/components/school/curriculum-grid";
@@ -42,15 +43,20 @@ export default function ElementaryPage() {
       {/* Photo Ticker Row 1 */}
       <PhotoTickerSection imageSets={[photos.tickerRows[0]]} />
 
+      {/* Goals Section */}
+      {data.goals && (
+        <SchoolGoals goals={data.goals.items} images={data.goals.images} />
+      )}
+
+      {/* Photo Ticker Row 2 - Same images, opposite direction */}
+      <PhotoTickerSection imageSets={[photos.tickerRows[0]]} />
+
       {/* Key Features */}
       <FeatureGrid
         heading={data.features.heading}
         subtitle={data.features.subtitle}
         features={data.features.items}
       />
-
-      {/* Photo Ticker Row 2 */}
-      <PhotoTickerSection imageSets={[photos.tickerRows[1]]} />
 
       {/* Curriculum Highlights */}
       <CurriculumGrid
