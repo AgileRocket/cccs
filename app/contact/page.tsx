@@ -32,7 +32,7 @@ export default function ContactPage() {
               Get in Touch
             </SectionHeading>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
               {/* Phone */}
               <div className="bg-white border border-border rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex items-start space-x-4">
@@ -97,22 +97,100 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Office Hours */}
-              <div className="bg-white border border-border rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center">
-                    <Clock className="h-7 w-7 text-cccs-purple-primary" />
-                  </div>
-                  <div className="flex-1">
-                    <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
-                      Office Hours
-                    </h3>
-                    <p className="text-lg text-muted-foreground">
-                      Monday - Friday
-                      <br />
-                      8:00 AM - 4:00 PM
-                    </p>
-                  </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Hours of Operation */}
+      <section className="py-20 bg-cccs-purple-light">
+        <div className="container mx-auto px-4">
+          <SectionHeading centered>Hours of Operation</SectionHeading>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-12">
+            {/* Elementary School */}
+            <div className="bg-white rounded-lg p-8 shadow-md">
+              <h3 className="text-2xl font-heading font-bold text-cccs-purple-primary mb-6 text-center border-b border-border pb-4">
+                Elementary School
+              </h3>
+              <div className="space-y-3">
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Mon</span>
+                  <span className="text-muted-foreground">8:20am - 3pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Tues</span>
+                  <span className="text-muted-foreground">8:20am - 3pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Wed</span>
+                  <span className="text-muted-foreground">8:20am - 3pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Thurs</span>
+                  <span className="text-muted-foreground">8:20am - 3pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Fri</span>
+                  <span className="text-muted-foreground">8:20am - 3pm</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Junior High */}
+            <div className="bg-white rounded-lg p-8 shadow-md">
+              <h3 className="text-2xl font-heading font-bold text-cccs-purple-primary mb-6 text-center border-b border-border pb-4">
+                Junior High
+              </h3>
+              <div className="space-y-3">
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Mon</span>
+                  <span className="text-muted-foreground">8:15am - 3pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Tues</span>
+                  <span className="text-muted-foreground">8:15am - 3pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Wed</span>
+                  <span className="text-muted-foreground">8:15am - 3pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Thurs</span>
+                  <span className="text-muted-foreground">8:15am - 3pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Fri</span>
+                  <span className="text-muted-foreground">8:15am - 3pm</span>
+                </div>
+              </div>
+            </div>
+
+            {/* High School */}
+            <div className="bg-white rounded-lg p-8 shadow-md">
+              <h3 className="text-2xl font-heading font-bold text-cccs-purple-primary mb-6 text-center border-b border-border pb-4">
+                High School
+              </h3>
+              <div className="space-y-3">
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Mon</span>
+                  <span className="text-muted-foreground">8:15am - 3:15pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Tues</span>
+                  <span className="text-muted-foreground">8:15am - 3:15pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Wed</span>
+                  <span className="text-muted-foreground">8:15am - 3:15pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Thurs</span>
+                  <span className="text-muted-foreground">8:15am - 3:15pm</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="font-semibold text-foreground">Fri</span>
+                  <span className="text-muted-foreground">8:15am - 3:15pm</span>
                 </div>
               </div>
             </div>

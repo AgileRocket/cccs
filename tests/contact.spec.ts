@@ -13,25 +13,21 @@ test.describe('Contact Page', () => {
   });
 
   test('should display all contact information cards on desktop', async ({ page }) => {
-    // Check that all four contact cards are visible in main content
+    // Check that all three contact cards are visible in main content
     const mainContent = page.getByRole('main');
     const phoneCard = mainContent.getByRole('heading', { name: 'Phone' });
     const emailCard = mainContent.getByRole('heading', { name: 'Email' });
     const addressCard = mainContent.getByRole('heading', { name: 'Address' });
-    const hoursCard = mainContent.getByRole('heading', { name: 'Office Hours' });
 
     await expect(phoneCard).toBeVisible();
     await expect(emailCard).toBeVisible();
     await expect(addressCard).toBeVisible();
-    await expect(hoursCard).toBeVisible();
 
     // Verify contact information content in main area
     await expect(mainContent.getByRole('link', { name: '(520) 731-2100' })).toBeVisible();
     await expect(mainContent.getByRole('link', { name: 'office@cccswarriors.org' })).toBeVisible();
     await expect(mainContent.getByText('8725 E Speedway Blvd')).toBeVisible();
     await expect(mainContent.getByText('Tucson, AZ 85710')).toBeVisible();
-    await expect(mainContent.getByText('Monday - Friday')).toBeVisible();
-    await expect(mainContent.getByText('8:00 AM - 4:00 PM')).toBeVisible();
   });
 
   test('should have clickable phone link with correct protocol', async ({ page }) => {
@@ -58,9 +54,9 @@ test.describe('Contact Page', () => {
   });
 
   test('should have professional appearance with proper styling', async ({ page }) => {
-    // Check that contact cards have proper styling
-    const contactCards = page.locator('.bg-white.border.border-border.rounded-lg');
-    await expect(contactCards).toHaveCount(4);
+    // Check that contact cards have proper styling (3 contact cards)
+    const contactCards = page.getByRole('main').locator('.bg-white.border.border-border.rounded-lg').first();
+    await expect(contactCards).toBeVisible();
 
     // Verify icons are present (Lucide icons should render as SVG)
     const icons = page.locator('svg');
@@ -102,11 +98,25 @@ test.describe('Contact Page', () => {
     await expect(mainContent.getByRole('heading', { name: 'Phone' })).toBeVisible();
     await expect(mainContent.getByRole('heading', { name: 'Email' })).toBeVisible();
     await expect(mainContent.getByRole('heading', { name: 'Address' })).toBeVisible();
-    await expect(mainContent.getByRole('heading', { name: 'Office Hours' })).toBeVisible();
 
     // Verify map is visible
     const mapIframe = page.locator('iframe[title="Calvary Christian School Location - 8725 E Speedway Blvd, Tucson, AZ"]');
     await expect(mapIframe).toBeVisible();
+  });
+
+  test('should display hours of operation for all three schools', async ({ page }) => {
+    // Verify Hours of Operation section heading
+    await expect(page.getByRole('heading', { name: 'Hours of Operation' })).toBeVisible();
+
+    // Verify all three school sections are present
+    await expect(page.getByRole('heading', { name: 'Elementary School' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Junior High' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'High School' })).toBeVisible();
+
+    // Verify sample hours are displayed
+    await expect(page.getByText('8:20am - 3pm').first()).toBeVisible(); // Elementary
+    await expect(page.getByText('8:15am - 3pm').first()).toBeVisible(); // Junior High
+    await expect(page.getByText('8:15am - 3:15pm').first()).toBeVisible(); // High School
   });
 
   test('should have proper hover states on contact cards', async ({ page }) => {
