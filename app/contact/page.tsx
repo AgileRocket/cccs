@@ -28,189 +28,96 @@ export default function ContactPage() {
         </div>
       </HeroSection>
 
-      {/* Contact Info & Form */}
+      {/* Contact Information */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
-          <div className="max-w-6xl mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-              {/* Contact Information */}
-              <div>
-                <SectionHeading>Get in Touch</SectionHeading>
-                <p className="text-lg text-muted-foreground mb-8">
-                  Have questions about admissions, curriculum, or campus life? We&apos;re
-                  here to help. Reach out to us and we&apos;ll get back to you soon.
-                </p>
+          <div className="max-w-5xl mx-auto">
+            <SectionHeading centered subtitle="We're here to help answer your questions">
+              Get in Touch
+            </SectionHeading>
 
-                <div className="space-y-6">
-                  {/* Phone */}
-                  <div className="flex items-start space-x-4">
-                    <div className="flex-shrink-0 w-12 h-12 bg-cccs-purple-light rounded-lg flex items-center justify-center">
-                      <Phone className="h-6 w-6 text-cccs-purple-primary" />
-                    </div>
-                    <div>
-                      <h3 className="font-heading font-semibold text-lg text-cccs-purple-primary mb-1">
-                        Phone
-                      </h3>
-                      <a
-                        href="tel:5207312100"
-                        className="text-muted-foreground hover:text-cccs-purple-accent transition-colors"
-                      >
-                        (520) 731-2100
-                      </a>
-                    </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+              {/* Phone */}
+              <div className="bg-white border border-border rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
+                <div className="flex items-start space-x-4">
+                  <div className="flex-shrink-0 w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center">
+                    <Phone className="h-7 w-7 text-cccs-purple-primary" />
                   </div>
-
-                  {/* Email */}
-                  <div className="flex items-start space-x-4">
-                    <div className="flex-shrink-0 w-12 h-12 bg-cccs-purple-light rounded-lg flex items-center justify-center">
-                      <Mail className="h-6 w-6 text-cccs-purple-primary" />
-                    </div>
-                    <div>
-                      <h3 className="font-heading font-semibold text-lg text-cccs-purple-primary mb-1">
-                        Email
-                      </h3>
-                      <a
-                        href="mailto:office@cccswarriors.org"
-                        className="text-muted-foreground hover:text-cccs-purple-accent transition-colors"
-                      >
-                        office@cccswarriors.org
-                      </a>
-                    </div>
-                  </div>
-
-                  {/* Address */}
-                  <div className="flex items-start space-x-4">
-                    <div className="flex-shrink-0 w-12 h-12 bg-cccs-purple-light rounded-lg flex items-center justify-center">
-                      <MapPin className="h-6 w-6 text-cccs-purple-primary" />
-                    </div>
-                    <div>
-                      <h3 className="font-heading font-semibold text-lg text-cccs-purple-primary mb-1">
-                        Address
-                      </h3>
-                      <a
-                        href="https://maps.google.com/?q=8725+E+Speedway+Blvd+Tucson+AZ+85710"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-muted-foreground hover:text-cccs-purple-accent transition-colors"
-                      >
-                        8725 E Speedway Blvd
-                        <br />
-                        Tucson, AZ 85710
-                      </a>
-                    </div>
-                  </div>
-
-                  {/* Office Hours */}
-                  <div className="flex items-start space-x-4">
-                    <div className="flex-shrink-0 w-12 h-12 bg-cccs-purple-light rounded-lg flex items-center justify-center">
-                      <Clock className="h-6 w-6 text-cccs-purple-primary" />
-                    </div>
-                    <div>
-                      <h3 className="font-heading font-semibold text-lg text-cccs-purple-primary mb-1">
-                        Office Hours
-                      </h3>
-                      <p className="text-muted-foreground">
-                        Monday - Friday
-                        <br />
-                        8:00 AM - 4:00 PM
-                      </p>
-                    </div>
+                  <div className="flex-1">
+                    <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
+                      Phone
+                    </h3>
+                    <a
+                      href="tel:5207312100"
+                      className="text-lg text-muted-foreground hover:text-cccs-purple-accent transition-colors"
+                    >
+                      (520) 731-2100
+                    </a>
                   </div>
                 </div>
               </div>
 
-              {/* Contact Form */}
-              <div className="bg-cccs-purple-light rounded-lg p-8">
-                <h3 className="text-2xl font-heading font-bold text-cccs-purple-primary mb-6">
-                  Send us a Message
-                </h3>
-                <form className="space-y-6">
-                  <div>
-                    <label
-                      htmlFor="name"
-                      className="block text-sm font-medium text-foreground mb-2"
-                    >
-                      Name *
-                    </label>
-                    <input
-                      type="text"
-                      id="name"
-                      name="name"
-                      required
-                      className="w-full px-4 py-2 rounded-lg border border-border bg-white focus:outline-none focus:ring-2 focus:ring-cccs-purple-accent"
-                    />
+              {/* Email */}
+              <div className="bg-white border border-border rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
+                <div className="flex items-start space-x-4">
+                  <div className="flex-shrink-0 w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center">
+                    <Mail className="h-7 w-7 text-cccs-purple-primary" />
                   </div>
-
-                  <div>
-                    <label
-                      htmlFor="email"
-                      className="block text-sm font-medium text-foreground mb-2"
+                  <div className="flex-1">
+                    <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
+                      Email
+                    </h3>
+                    <a
+                      href="mailto:office@cccswarriors.org"
+                      className="text-lg text-muted-foreground hover:text-cccs-purple-accent transition-colors break-all"
                     >
-                      Email *
-                    </label>
-                    <input
-                      type="email"
-                      id="email"
-                      name="email"
-                      required
-                      className="w-full px-4 py-2 rounded-lg border border-border bg-white focus:outline-none focus:ring-2 focus:ring-cccs-purple-accent"
-                    />
+                      office@cccswarriors.org
+                    </a>
                   </div>
+                </div>
+              </div>
 
-                  <div>
-                    <label
-                      htmlFor="phone"
-                      className="block text-sm font-medium text-foreground mb-2"
+              {/* Address */}
+              <div className="bg-white border border-border rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
+                <div className="flex items-start space-x-4">
+                  <div className="flex-shrink-0 w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center">
+                    <MapPin className="h-7 w-7 text-cccs-purple-primary" />
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
+                      Address
+                    </h3>
+                    <a
+                      href="https://maps.google.com/?q=8725+E+Speedway+Blvd+Tucson+AZ+85710"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-lg text-muted-foreground hover:text-cccs-purple-accent transition-colors"
                     >
-                      Phone
-                    </label>
-                    <input
-                      type="tel"
-                      id="phone"
-                      name="phone"
-                      className="w-full px-4 py-2 rounded-lg border border-border bg-white focus:outline-none focus:ring-2 focus:ring-cccs-purple-accent"
-                    />
+                      8725 E Speedway Blvd
+                      <br />
+                      Tucson, AZ 85710
+                    </a>
                   </div>
+                </div>
+              </div>
 
-                  <div>
-                    <label
-                      htmlFor="subject"
-                      className="block text-sm font-medium text-foreground mb-2"
-                    >
-                      Subject *
-                    </label>
-                    <input
-                      type="text"
-                      id="subject"
-                      name="subject"
-                      required
-                      className="w-full px-4 py-2 rounded-lg border border-border bg-white focus:outline-none focus:ring-2 focus:ring-cccs-purple-accent"
-                    />
+              {/* Office Hours */}
+              <div className="bg-white border border-border rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
+                <div className="flex items-start space-x-4">
+                  <div className="flex-shrink-0 w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center">
+                    <Clock className="h-7 w-7 text-cccs-purple-primary" />
                   </div>
-
-                  <div>
-                    <label
-                      htmlFor="message"
-                      className="block text-sm font-medium text-foreground mb-2"
-                    >
-                      Message *
-                    </label>
-                    <textarea
-                      id="message"
-                      name="message"
-                      required
-                      rows={5}
-                      className="w-full px-4 py-2 rounded-lg border border-border bg-white focus:outline-none focus:ring-2 focus:ring-cccs-purple-accent resize-none"
-                    />
+                  <div className="flex-1">
+                    <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
+                      Office Hours
+                    </h3>
+                    <p className="text-lg text-muted-foreground">
+                      Monday - Friday
+                      <br />
+                      8:00 AM - 4:00 PM
+                    </p>
                   </div>
-
-                  <button
-                    type="submit"
-                    className="w-full bg-cccs-purple-primary text-white font-medium py-3 px-6 rounded-lg hover:bg-cccs-purple-accent transition-colors"
-                  >
-                    Send Message
-                  </button>
-                </form>
+                </div>
               </div>
             </div>
           </div>
@@ -218,16 +125,16 @@ export default function ContactPage() {
       </section>
 
       {/* Map Section */}
-      <section className="h-96 bg-muted">
+      <section className="h-[500px] bg-muted">
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3374.8676!2d-110.8356!3d32.2367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86d671c5e5c5c5c5%3A0x5c5c5c5c5c5c5c5c!2s8725%20E%20Speedway%20Blvd%2C%20Tucson%2C%20AZ%2085710!5e0!3m2!1sen!2sus!4v1234567890"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3376.506!2d-110.8356484!3d32.2367249!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86d671a8c4c8c8c9%3A0x8c8c8c8c8c8c8c8c!2s8725%20E%20Speedway%20Blvd%2C%20Tucson%2C%20AZ%2085710!5e0!3m2!1sen!2sus!4v1699999999999"
           width="100%"
           height="100%"
           style={{ border: 0 }}
           allowFullScreen
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
-          title="CCCS Warriors Location"
+          title="Calvary Christian School Location - 8725 E Speedway Blvd, Tucson, AZ"
         />
       </section>
     </>
