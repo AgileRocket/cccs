@@ -52,7 +52,6 @@ export interface SchoolPageData {
   // Goals Section
   goals?: {
     items: { text: string }[];
-    images: string[];
   };
 
   // Overview Section
@@ -116,13 +115,6 @@ export const elementaryData: SchoolPageData = {
       { text: "Helping Others" },
       { text: "Following God's Path" },
       { text: "Building Strong Faith" },
-    ],
-    images: [
-      "/Schools/Elementary/Calvary Website Photos Mar 2023/calvary-033.jpg",
-      "/Schools/Elementary/Calvary Website Photos Mar 2023/calvary-027.jpg",
-      "/Schools/Elementary/Calvary Website Photos Mar 2023/calvary-026.jpg",
-      "/Schools/Elementary/Calvary Website Photos Mar 2023/calvary-032.jpg",
-      "/Schools/Elementary/Calvary Website Photos Mar 2023/calvary-018.jpg",
     ],
   },
 

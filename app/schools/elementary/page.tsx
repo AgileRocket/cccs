@@ -44,9 +44,7 @@ export default function ElementaryPage() {
       <PhotoTickerSection imageSets={[photos.tickerRows[0]]} />
 
       {/* Goals Section */}
-      {data.goals && (
-        <SchoolGoals goals={data.goals.items} images={data.goals.images} />
-      )}
+      {data.goals && <SchoolGoals goals={data.goals.items} />}
 
       {/* Photo Ticker Row 2 - Same images, opposite direction */}
       <PhotoTickerSection imageSets={[photos.tickerRows[0]]} />
