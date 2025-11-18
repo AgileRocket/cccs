@@ -119,14 +119,14 @@ export function Footer() {
           <div className="lg:col-span-4">
             <div className="w-full h-48 lg:h-full min-h-[200px] rounded-lg overflow-hidden border border-white/20">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3374.869!2d-110.8682!3d32.2368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86d671a5b5b5b5b5%3A0x5b5b5b5b5b5b5b5!2s8725%20E%20Speedway%20Blvd%2C%20Tucson%2C%20AZ%2085710!5e0!3m2!1sen!2sus!4v1234567890"
+                src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d969.158681889889!2d-110.80474757599163!3d32.23642118071856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1s8725%20E%20Speedway%20Blvd%208835%20and%208835%20E%20Speedway%20Blvd%2C%20Tucson%2C%20AZ%2085710!5e0!3m2!1sen!2sus!4v1763491699826!5m2!1sen!2sus"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Calvary Christian School Location"
+                title="Calvary Christian School Locations"
               />
             </div>
           </div>
