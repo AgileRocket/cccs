@@ -14,7 +14,7 @@ export function PhotoTickerSection({
   direction = "right",
 }: PhotoTickerSectionProps) {
   return (
-    <section className="w-full bg-white py-12">
+    <section className="w-full bg-white py-6">
       <div className="w-full overflow-hidden">
         {imageSets.map((images, index) => (
           <PhotoTickerRow
