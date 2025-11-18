@@ -22,7 +22,7 @@ export function PhotoTickerSection({
             images={images}
             direction={direction}
             speed={speed}
-            height="h-64 md:h-80"
+            height="h-48 md:h-56"
           />
         ))}
       </div>

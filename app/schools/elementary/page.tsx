@@ -41,13 +41,13 @@ export default function ElementaryPage() {
       )}
 
       {/* Photo Ticker Row 1 */}
-      <PhotoTickerSection imageSets={[photos.tickerRows[0]]} />
+      <PhotoTickerSection imageSets={[photos.tickerRows[0]]} direction="right" />
 
       {/* Goals Section */}
       {data.goals && <SchoolGoals goals={data.goals.items} />}
 
       {/* Photo Ticker Row 2 - Same images, opposite direction */}
-      <PhotoTickerSection imageSets={[photos.tickerRows[0]]} />
+      <PhotoTickerSection imageSets={[photos.tickerRows[0]]} direction="left" />
 
       {/* Key Features */}
       <FeatureGrid
