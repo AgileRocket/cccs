@@ -28,7 +28,7 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-white border-t border-gray-200">
+    <footer className="relative z-30 bg-cccs-purple-primary text-white">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
           {/* Left Column: Logo and Social */}
@@ -43,10 +43,10 @@ export function Footer() {
               />
             </Link>
             <div className="mb-4">
-              <h3 className="uppercase text-cccs-purple-primary mb-1" style={{ fontFamily: 'var(--font-anton)', fontSize: '18px', letterSpacing: '0.05em', lineHeight: '1em', fontWeight: 400 }}>
+              <h3 className="uppercase text-white mb-1" style={{ fontFamily: 'var(--font-anton)', fontSize: '18px', letterSpacing: '0.05em', lineHeight: '1em', fontWeight: 400 }}>
                 Calvary Christian School
               </h3>
-              <p className="font-heading font-normal uppercase text-gray-600" style={{ fontSize: '11px', letterSpacing: '-0.03em', lineHeight: '1em' }}>
+              <p className="font-heading font-normal uppercase text-white/80" style={{ fontSize: '11px', letterSpacing: '-0.03em', lineHeight: '1em' }}>
                 Love God • Love People • Love Out Loud
               </p>
             </div>
@@ -58,7 +58,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={item.name}
-                  className="w-10 h-10 rounded-full bg-cccs-purple-primary hover:bg-cccs-purple-accent transition-colors flex items-center justify-center text-white"
+                  className="w-10 h-10 rounded-full bg-white/20 hover:bg-cccs-purple-accent transition-colors flex items-center justify-center text-white"
                 >
                   <item.icon className="h-5 w-5" />
                 </a>
@@ -68,7 +68,7 @@ export function Footer() {
 
           {/* Middle Column: Extra Links */}
           <div className="lg:col-span-2">
-            <h4 className="text-sm font-heading font-bold text-cccs-purple-primary uppercase tracking-wider mb-4">
+            <h4 className="text-sm font-heading font-bold text-white uppercase tracking-wider mb-4">
               Extra Links
             </h4>
             <ul className="space-y-2">
@@ -76,7 +76,7 @@ export function Footer() {
                 <li key={item.name}>
                   <Link
                     href={item.href}
-                    className="text-sm text-gray-600 hover:text-cccs-purple-accent transition-colors inline-block"
+                    className="text-sm text-white/80 hover:text-white transition-colors inline-block"
                   >
                     {item.name}
                   </Link>
@@ -87,19 +87,19 @@ export function Footer() {
 
           {/* Middle Column: Contact Info */}
           <div className="lg:col-span-3">
-            <h4 className="text-sm font-heading font-bold text-cccs-purple-primary uppercase tracking-wider mb-4">
+            <h4 className="text-sm font-heading font-bold text-white uppercase tracking-wider mb-4">
               Contact Us
             </h4>
-            <div className="space-y-3 text-sm text-gray-600">
+            <div className="space-y-3 text-sm text-white/80">
               <a
                 href={footerNavigation.contact.phoneHref}
-                className="block hover:text-cccs-purple-accent transition-colors"
+                className="block hover:text-white transition-colors"
               >
                 {footerNavigation.contact.phone}
               </a>
               <a
                 href={footerNavigation.contact.emailHref}
-                className="block hover:text-cccs-purple-accent transition-colors break-words"
+                className="block hover:text-white transition-colors break-words"
               >
                 {footerNavigation.contact.email}
               </a>
@@ -107,7 +107,7 @@ export function Footer() {
                 href={footerNavigation.contact.mapHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block hover:text-cccs-purple-accent transition-colors"
+                className="block hover:text-white transition-colors"
               >
                 {footerNavigation.contact.address}<br />
                 {footerNavigation.contact.cityState}
@@ -117,7 +117,7 @@ export function Footer() {
 
           {/* Right Column: Map */}
           <div className="lg:col-span-4">
-            <div className="w-full h-48 lg:h-full min-h-[200px] rounded-lg overflow-hidden border border-gray-200">
+            <div className="w-full h-48 lg:h-full min-h-[200px] rounded-lg overflow-hidden border border-white/20">
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3374.869!2d-110.8682!3d32.2368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86d671a5b5b5b5b5%3A0x5b5b5b5b5b5b5b5!2s8725%20E%20Speedway%20Blvd%2C%20Tucson%2C%20AZ%2085710!5e0!3m2!1sen!2sus!4v1234567890"
                 width="100%"
@@ -133,8 +133,8 @@ export function Footer() {
         </div>
 
         {/* Bottom: Copyright and Powered By */}
-        <div className="mt-12 pt-8 border-t border-gray-200">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+        <div className="mt-12 pt-8 border-t border-white/20">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/60">
             <p>
               © {currentYear} Calvary Christian School. All rights reserved.
             </p>
@@ -144,7 +144,7 @@ export function Footer() {
                 href="https://agilerocket.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-semibold text-cccs-purple-primary hover:text-cccs-purple-accent transition-colors"
+                className="font-semibold text-white hover:text-cccs-purple-accent transition-colors"
               >
                 AGILEROCKET
               </a>
