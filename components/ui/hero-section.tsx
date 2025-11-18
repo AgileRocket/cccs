@@ -29,6 +29,7 @@ export function HeroSection({
             muted
             playsInline
             className="h-full w-full object-cover"
+            aria-label="Hero background video"
           >
             <source src={backgroundVideo} type="video/mp4" />
           </video>

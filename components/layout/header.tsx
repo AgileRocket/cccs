@@ -51,7 +51,9 @@ export function Header() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
-      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-4">
+      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-4 relative">
+        {/* Blur overlay extending behind entire header - constrained to container */}
+        <div className="absolute inset-x-4 sm:inset-x-6 lg:inset-x-8 top-0 h-24 backdrop-blur-md" />
         <div className="flex h-20 items-center justify-between bg-white/90 backdrop-blur-md rounded-2xl shadow-lg px-6 border border-border/20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 sm:gap-3">
@@ -88,7 +90,7 @@ export function Header() {
                 Home ▼
               </Link>
               {openDropdown === 'home' && (
-                <div className="absolute top-full left-0 mt-2 w-56 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
+                <div className="absolute top-full left-0 mt-2 w-56 bg-white rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
                   {navigationItems.home.map((item) => (
                     <Link
                       key={item.name}
@@ -116,7 +118,7 @@ export function Header() {
                 Schools ▼
               </Link>
               {openDropdown === 'schools' && (
-                <div className="absolute top-full left-0 mt-2 w-56 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
+                <div className="absolute top-full left-0 mt-2 w-56 bg-white rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
                   {navigationItems.schools.map((item) => (
                     <Link
                       key={item.name}
@@ -144,7 +146,7 @@ export function Header() {
                 Admissions ▼
               </Link>
               {openDropdown === 'admissions' && (
-                <div className="absolute top-full left-0 mt-2 w-56 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
+                <div className="absolute top-full left-0 mt-2 w-56 bg-white rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
                   {navigationItems.admissions.map((item) => (
                     <Link
                       key={item.name}
@@ -172,7 +174,7 @@ export function Header() {
                 Resources ▼
               </Link>
               {openDropdown === 'resources' && (
-                <div className="absolute top-full left-0 mt-2 w-56 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
+                <div className="absolute top-full left-0 mt-2 w-56 bg-white rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
                   {navigationItems.resources.map((item) => (
                     <Link
                       key={item.name}
@@ -219,7 +221,7 @@ export function Header() {
 
       {/* Mobile menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden mt-2 mx-4 bg-white/95 backdrop-blur-md rounded-2xl shadow-lg border border-border/20">
+        <div className="lg:hidden mt-2 mx-4 bg-white rounded-2xl shadow-lg border border-border/20">
           <div className="space-y-1 px-4 pb-3 pt-2">
             <Link
               href="/"

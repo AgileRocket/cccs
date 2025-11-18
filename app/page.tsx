@@ -27,6 +27,60 @@ export default function Home() {
         {/* Books image at the top of scrolling content */}
         <BooksImage />
 
+        {/* Mission Video */}
+        <div className="relative py-20 bg-white overflow-hidden">
+          {/* Animated squares background */}
+          <div className="absolute inset-0 pointer-events-none">
+            <div className="absolute w-12 h-12 bg-cccs-purple-primary/10 rounded-lg animate-[float1_18s_ease-in-out_infinite]" style={{ top: '8%', left: '3%' }} />
+            <div className="absolute w-10 h-10 bg-cccs-purple-accent/10 rounded-lg animate-[float2_22s_ease-in-out_infinite_1s]" style={{ top: '15%', left: '15%' }} />
+            <div className="absolute w-14 h-14 bg-cccs-purple-primary/8 rounded-lg animate-[float3_26s_ease-in-out_infinite_3s]" style={{ top: '65%', left: '8%' }} />
+            <div className="absolute w-8 h-8 bg-cccs-purple-accent/12 rounded-lg animate-[float4_20s_ease-in-out_infinite_2s]" style={{ top: '82%', left: '12%' }} />
+            <div className="absolute w-16 h-16 bg-cccs-purple-primary/10 rounded-lg animate-[float5_24s_ease-in-out_infinite_4s]" style={{ top: '25%', right: '5%' }} />
+            <div className="absolute w-11 h-11 bg-cccs-purple-accent/10 rounded-lg animate-[float1_28s_ease-in-out_infinite_2.5s]" style={{ top: '50%', right: '12%' }} />
+            <div className="absolute w-9 h-9 bg-cccs-purple-primary/12 rounded-lg animate-[float2_19s_ease-in-out_infinite_1.5s]" style={{ top: '78%', right: '18%' }} />
+            <div className="absolute w-13 h-13 bg-cccs-purple-accent/8 rounded-lg animate-[float3_25s_ease-in-out_infinite_3.5s]" style={{ top: '35%', left: '45%' }} />
+            <div className="absolute w-10 h-10 bg-cccs-purple-primary/10 rounded-lg animate-[float4_21s_ease-in-out_infinite_0.5s]" style={{ top: '58%', left: '55%' }} />
+            <div className="absolute w-12 h-12 bg-cccs-purple-accent/10 rounded-lg animate-[float5_23s_ease-in-out_infinite_2.8s]" style={{ top: '10%', right: '25%' }} />
+          </div>
+
+          <div className="container mx-auto px-4 relative z-10">
+            <div className="max-w-7xl mx-auto">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                {/* Text Content - Left Side */}
+                <div className="space-y-6">
+                  <h2 className="text-4xl md:text-5xl font-heading font-bold text-cccs-purple-primary uppercase tracking-tight">
+                    Mission
+                  </h2>
+                  <p className="text-lg text-gray-700 leading-relaxed">
+                    Because Jesus is real, we are a family of faith, fully engaged, allowing the Spirit to transform our students through learning that is Godly, relational, and reproducible.
+                  </p>
+                  <div className="pt-2">
+                    <CTAButton href="/about" variant="primary" size="lg">
+                      Get to Know Us
+                    </CTAButton>
+                  </div>
+                </div>
+
+                {/* Video - Right Side */}
+                <div className="relative">
+                  <div className="aspect-video rounded-lg overflow-hidden shadow-2xl">
+                    <video
+                      controls
+                      poster="/videos/mission-poster.jpg"
+                      className="w-full h-full"
+                      aria-label="School mission statement video"
+                      preload="metadata"
+                    >
+                      <source src="/videos/mission_compressed.mp4" type="video/mp4" />
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* Mission Values */}
         <div className="py-20 bg-cccs-purple-light">
           <div className="container mx-auto px-4">
@@ -91,27 +145,6 @@ export default function Home() {
                 href="/schools/high-school"
                 imageClassName="h-80"
               />
-            </div>
-          </div>
-        </div>
-
-        {/* Mission Video */}
-        <div className="py-20 bg-cccs-purple-primary text-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-5xl mx-auto">
-              <SectionHeading centered className="text-white [&>h2]:text-white">
-                Our Mission
-              </SectionHeading>
-              <div className="aspect-video rounded-lg overflow-hidden shadow-2xl">
-                <video
-                  controls
-                  poster="/videos/mission-poster.jpg"
-                  className="w-full h-full"
-                >
-                  <source src="/videos/mission_compressed.mp4" type="video/mp4" />
-                  Your browser does not support the video tag.
-                </video>
-              </div>
             </div>
           </div>
         </div>
