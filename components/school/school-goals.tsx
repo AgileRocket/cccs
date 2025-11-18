@@ -14,7 +14,7 @@ export function SchoolGoals({ goals }: SchoolGoalsProps) {
           {/* Goals Content */}
           <div className="flex flex-col md:flex-row gap-8 md:gap-12 items-center">
             {/* Left Side - Title */}
-            <div className="w-full md:w-2/5 text-center md:text-left border-r-0 md:border-r-2 md:border-gray-200 md:pr-8">
+            <div className="w-full md:w-2/5 text-center border-r-0 md:border-r-2 md:border-gray-200 md:pr-8">
               <h2 className="text-6xl md:text-7xl font-heading font-bold text-cccs-purple-primary mb-4">
                 GOALS
               </h2>
@@ -26,7 +26,7 @@ export function SchoolGoals({ goals }: SchoolGoalsProps) {
             </div>
 
             {/* Right Side - Goals Grid */}
-            <div className="w-full md:w-3/5">
+            <div className="w-full md:w-3/5 flex justify-center">
               <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
                 {goals.map((goal, index) => (
                   <div
