@@ -27,6 +27,51 @@ export default function Home() {
         {/* Books image at the top of scrolling content */}
         <BooksImage />
 
+        {/* Mission Video */}
+        <div className="relative py-20 bg-white overflow-hidden">
+          {/* Animated squares background */}
+          <div className="absolute inset-0 pointer-events-none">
+            <div className="absolute w-20 h-20 bg-cccs-purple-primary/10 rounded-lg animate-[float_20s_ease-in-out_infinite]" style={{ top: '10%', left: '5%' }} />
+            <div className="absolute w-16 h-16 bg-cccs-purple-accent/10 rounded-lg animate-[float_25s_ease-in-out_infinite_2s]" style={{ top: '60%', left: '10%' }} />
+            <div className="absolute w-24 h-24 bg-cccs-purple-primary/10 rounded-lg animate-[float_30s_ease-in-out_infinite_4s]" style={{ top: '30%', right: '8%' }} />
+            <div className="absolute w-14 h-14 bg-cccs-purple-accent/10 rounded-lg animate-[float_22s_ease-in-out_infinite_1s]" style={{ top: '75%', right: '15%' }} />
+            <div className="absolute w-18 h-18 bg-cccs-purple-primary/10 rounded-lg animate-[float_28s_ease-in-out_infinite_3s]" style={{ top: '45%', left: '50%' }} />
+          </div>
+
+          <div className="container mx-auto px-4 relative z-10">
+            <div className="max-w-7xl mx-auto">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                {/* Text Content - Left Side */}
+                <div className="space-y-6">
+                  <h2 className="text-4xl md:text-5xl font-heading font-bold text-cccs-purple-primary">
+                    Our Mission
+                  </h2>
+                  <p className="text-lg text-gray-700 leading-relaxed">
+                    At Calvary Christian School, we are committed to providing an exceptional Christ-centered education that nurtures spiritual growth, academic excellence, and character development. We partner with families to equip students to love God, love people, and love out loud in every aspect of their lives.
+                  </p>
+                  <p className="text-lg text-gray-700 leading-relaxed">
+                    Through our devotional, relational, missional, and reproducible approach, we prepare students to make a lasting impact for Christ in their communities and beyond.
+                  </p>
+                </div>
+
+                {/* Video - Right Side */}
+                <div className="relative">
+                  <div className="aspect-video rounded-lg overflow-hidden shadow-2xl">
+                    <video
+                      controls
+                      poster="/videos/mission-poster.jpg"
+                      className="w-full h-full"
+                    >
+                      <source src="/videos/mission_compressed.mp4" type="video/mp4" />
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* Mission Values */}
         <div className="py-20 bg-cccs-purple-light">
           <div className="container mx-auto px-4">
@@ -91,27 +136,6 @@ export default function Home() {
                 href="/schools/high-school"
                 imageClassName="h-80"
               />
-            </div>
-          </div>
-        </div>
-
-        {/* Mission Video */}
-        <div className="py-20 bg-cccs-purple-primary text-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-5xl mx-auto">
-              <SectionHeading centered className="text-white [&>h2]:text-white">
-                Our Mission
-              </SectionHeading>
-              <div className="aspect-video rounded-lg overflow-hidden shadow-2xl">
-                <video
-                  controls
-                  poster="/videos/mission-poster.jpg"
-                  className="w-full h-full"
-                >
-                  <source src="/videos/mission_compressed.mp4" type="video/mp4" />
-                  Your browser does not support the video tag.
-                </video>
-              </div>
             </div>
           </div>
         </div>
