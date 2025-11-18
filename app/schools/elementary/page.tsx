@@ -46,8 +46,8 @@ export default function ElementaryPage() {
       {/* Goals Section */}
       {data.goals && <SchoolGoals goals={data.goals.items} />}
 
-      {/* Photo Ticker Row 2 - Same images, opposite direction */}
-      <PhotoTickerSection imageSets={[photos.tickerRows[0]]} direction="left" />
+      {/* Photo Ticker Row 2 - Different images, opposite direction */}
+      <PhotoTickerSection imageSets={[photos.tickerRows[1]]} direction="left" />
 
       {/* Key Features */}
       <FeatureGrid
