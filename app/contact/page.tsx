@@ -35,65 +35,59 @@ export default function ContactPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
               {/* Phone */}
               <div className="bg-white border border-border rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center">
+                <div className="flex flex-col items-center text-center">
+                  <div className="w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center mb-4">
                     <Phone className="h-7 w-7 text-cccs-purple-primary" />
                   </div>
-                  <div className="flex-1">
-                    <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
-                      Phone
-                    </h3>
-                    <a
-                      href="tel:5207312100"
-                      className="text-lg text-muted-foreground hover:text-cccs-purple-accent transition-colors"
-                    >
-                      (520) 731-2100
-                    </a>
-                  </div>
+                  <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
+                    Phone
+                  </h3>
+                  <a
+                    href="tel:5207312100"
+                    className="text-lg text-muted-foreground hover:text-cccs-purple-accent transition-colors"
+                  >
+                    (520) 731-2100
+                  </a>
                 </div>
               </div>
 
               {/* Email */}
               <div className="bg-white border border-border rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center">
+                <div className="flex flex-col items-center text-center">
+                  <div className="w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center mb-4">
                     <Mail className="h-7 w-7 text-cccs-purple-primary" />
                   </div>
-                  <div className="flex-1">
-                    <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
-                      Email
-                    </h3>
-                    <a
-                      href="mailto:office@cccswarriors.org"
-                      className="text-lg text-muted-foreground hover:text-cccs-purple-accent transition-colors break-all"
-                    >
-                      office@cccswarriors.org
-                    </a>
-                  </div>
+                  <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
+                    Email
+                  </h3>
+                  <a
+                    href="mailto:office@cccswarriors.org"
+                    className="text-lg text-muted-foreground hover:text-cccs-purple-accent transition-colors"
+                  >
+                    office@cccswarriors.org
+                  </a>
                 </div>
               </div>
 
               {/* Address */}
               <div className="bg-white border border-border rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center">
+                <div className="flex flex-col items-center text-center">
+                  <div className="w-14 h-14 bg-cccs-purple-light rounded-lg flex items-center justify-center mb-4">
                     <MapPin className="h-7 w-7 text-cccs-purple-primary" />
                   </div>
-                  <div className="flex-1">
-                    <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
-                      Address
-                    </h3>
-                    <a
-                      href="https://maps.google.com/?q=8725+E+Speedway+Blvd+Tucson+AZ+85710"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-lg text-muted-foreground hover:text-cccs-purple-accent transition-colors"
-                    >
-                      8725 E Speedway Blvd
-                      <br />
-                      Tucson, AZ 85710
-                    </a>
-                  </div>
+                  <h3 className="font-heading font-semibold text-xl text-cccs-purple-primary mb-2">
+                    Address
+                  </h3>
+                  <a
+                    href="https://maps.google.com/?q=8725+E+Speedway+Blvd+Tucson+AZ+85710"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-lg text-muted-foreground hover:text-cccs-purple-accent transition-colors"
+                  >
+                    8725 E Speedway Blvd
+                    <br />
+                    Tucson, AZ 85710
+                  </a>
                 </div>
               </div>
 
