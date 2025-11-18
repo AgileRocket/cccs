@@ -19,7 +19,9 @@ export function SchoolGoals({ goals }: SchoolGoalsProps) {
                 GOALS
               </h2>
               <p className="text-lg md:text-xl text-gray-700">
-                We want our students to flourish. Here&apos;s how.
+                We want our students to flourish.
+                <br />
+                Here&apos;s how.
               </p>
             </div>
 
