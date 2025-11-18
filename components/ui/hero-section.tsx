@@ -43,15 +43,24 @@ export function HeroSection({
         />
       )}
 
-      {/* Overlay */}
+      {/* Overlay - Horizontal white gradient + Radial white gradient on right + Linear gradient bottom to top */}
       {overlay && (backgroundVideo || backgroundImage) && (
-        <div className="absolute inset-0 z-10 bg-black/40" />
+        <div
+          className="absolute inset-0 z-10"
+          style={{
+            background: `
+              linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 100%),
+              radial-gradient(circle at right center, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0) 50%),
+              linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0.1) 100%)
+            `
+          }}
+        />
       )}
 
       {/* Content */}
       <div
         className={cn(
-          "relative z-20",
+          "relative z-20 w-full h-full",
           centered && "flex items-center justify-center text-center"
         )}
       >

@@ -1,4 +1,4 @@
-import { Inter, Poppins, DM_Sans } from 'next/font/google';
+import { Inter, Poppins, DM_Sans, Anton } from 'next/font/google';
 
 export const inter = Inter({
   subsets: ['latin'],
@@ -17,5 +17,13 @@ export const poppins = Poppins({
 export const dmSans = DM_Sans({
   subsets: ['latin'],
   variable: '--font-dm-sans',
+  display: 'swap',
+});
+
+// Anton as alternative to Bernard MT Condensed (bold condensed display font)
+export const anton = Anton({
+  weight: '400',
+  subsets: ['latin'],
+  variable: '--font-anton',
   display: 'swap',
 });

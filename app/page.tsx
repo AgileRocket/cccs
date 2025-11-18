@@ -9,30 +9,16 @@ export default function Home() {
       {/* Hero Section with Video Background */}
       <HeroSection
         backgroundVideo="/home/hero_vid_compressed.mp4"
-        className="min-h-[100vh] -mt-28"
+        className="min-h-[100vh] h-[100vh] -mt-28"
+        centered={false}
       >
-        <div className="container mx-auto px-4 py-32">
-          <div className="max-w-4xl mx-auto text-white">
-            <p className="text-xl md:text-2xl font-accent mb-6 tracking-wider">
-              love god • love people • love out loud
-            </p>
-            <h1 className="text-5xl md:text-7xl font-heading font-bold mb-6">
-              Calvary Christian School
-            </h1>
-            <p className="text-xl md:text-2xl mb-8 leading-relaxed">
-              Because Jesus is real, we are a family of faith, fully engaged,
-              allowing the Spirit to transform our students through learning
-              that is Godly, relational, and reproducible.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <CTAButton href="/about" variant="primary" size="lg">
-                Get to Know Us
-              </CTAButton>
-              <CTAButton href="/admissions/apply#tour" variant="outline" size="lg">
-                Schedule a Tour
-              </CTAButton>
-            </div>
-          </div>
+        <div className="absolute right-0 top-1/2 -translate-y-1/2 pr-8 md:pr-16 lg:pr-24 z-30">
+          <h2 className="text-6xl font-heading font-medium leading-[1.4] tracking-[-0.04em] text-left" style={{ color: '#43274A' }}>
+            <span className="block animate-[slideInRight_0.6s_ease-out_0.1s_both]">Devotional</span>
+            <span className="block animate-[slideInRight_0.6s_ease-out_0.3s_both]">Relational</span>
+            <span className="block animate-[slideInRight_0.6s_ease-out_0.5s_both]">Missional</span>
+            <span className="block animate-[slideInRight_0.6s_ease-out_0.7s_both]">Reproducible</span>
+          </h2>
         </div>
       </HeroSection>
 

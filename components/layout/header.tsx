@@ -3,17 +3,35 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
-import { Menu, X, Heart } from "lucide-react";
+import { Menu, X, Heart, GraduationCap, FileText, Users, Phone, BookOpen, DollarSign, Lightbulb, School, Award, Briefcase, Globe } from "lucide-react";
 
-const navigation = [
-  { name: "Home", href: "/", dropdown: false },
-  { name: "Schools", href: "/schools", dropdown: true },
-  { name: "Admissions", href: "/admissions", dropdown: true },
-  { name: "Resources", href: "/resources", dropdown: true },
-];
+const navigationItems = {
+  home: [
+    { name: "Get To Know Us", href: "/about", icon: Users },
+    { name: "Contact Us", href: "/contact", icon: Phone },
+  ],
+  schools: [
+    { name: "Elementary", href: "/schools/elementary", icon: BookOpen },
+    { name: "Junior High", href: "/schools/jr-high", icon: GraduationCap },
+    { name: "High School", href: "/schools/high-school", icon: School },
+  ],
+  admissions: [
+    { name: "Apply", href: "/admissions/apply", icon: FileText },
+    { name: "Scholarships", href: "/admissions/scholarships", icon: DollarSign },
+  ],
+  resources: [
+    { name: "FACTS SIS", href: "/resources/facts", icon: Lightbulb },
+    { name: "K-8 Resources", href: "/resources/k8", icon: BookOpen },
+    { name: "HS Resources", href: "/resources/hs", icon: GraduationCap },
+    { name: "Alumni", href: "/resources/alumni", icon: Award },
+    { name: "Careers", href: "/resources/careers", icon: Briefcase },
+    { name: "Parent Portal", href: "/resources/parent-portal", icon: Globe },
+  ],
+};
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [openDropdown, setOpenDropdown] = useState<string | null>(null);
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
@@ -24,15 +42,15 @@ export function Header() {
             <Image
               src="/ccs_logo.png"
               alt="CCCS Warriors Shield"
-              width={60}
-              height={60}
+              width={96}
+              height={80}
               priority
             />
-            <div className="flex flex-col">
-              <span className="text-xl md:text-2xl font-heading font-bold text-cccs-gray-dark uppercase tracking-tight leading-none">
+            <div className="flex flex-col justify-center items-center">
+              <span className="uppercase" style={{ fontFamily: 'var(--font-anton)', fontSize: '34px', color: '#43274A', letterSpacing: '0.05em', lineHeight: '1em', fontWeight: 400 }}>
                 Calvary Christian School
               </span>
-              <span className="text-xs md:text-sm text-muted-foreground uppercase tracking-wide">
+              <span className="font-heading font-normal uppercase" style={{ fontSize: '18px', color: '#2D2030', letterSpacing: '-0.03em', lineHeight: '1em' }}>
                 Love God • Love People • Love Out Loud
               </span>
             </div>
@@ -40,27 +58,126 @@ export function Header() {
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex lg:items-center lg:gap-8">
-            {navigation.map((item) => (
+            {/* Home */}
+            <div
+              className="relative"
+              onMouseEnter={() => setOpenDropdown('home')}
+              onMouseLeave={() => setOpenDropdown(null)}
+            >
               <Link
-                key={item.name}
-                href={item.href}
-                className="text-sm font-medium text-foreground transition-colors hover:text-cccs-purple-accent relative group"
+                href="/"
+                className="text-sm font-medium text-foreground transition-colors hover:text-cccs-purple-accent"
               >
-                {item.name}
-                {item.dropdown && (
-                  <span className="ml-1 text-xs">▼</span>
-                )}
+                Home ▼
               </Link>
-            ))}
+              {openDropdown === 'home' && (
+                <div className="absolute top-full left-0 mt-2 w-56 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
+                  {navigationItems.home.map((item) => (
+                    <Link
+                      key={item.name}
+                      href={item.href}
+                      className="flex items-center gap-3 px-4 py-2 text-sm text-gray-500 hover:bg-muted hover:text-cccs-purple-accent transition-colors"
+                    >
+                      <item.icon className="h-4 w-4" />
+                      {item.name}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
 
-            {/* Give Button */}
+            {/* Schools */}
+            <div
+              className="relative"
+              onMouseEnter={() => setOpenDropdown('schools')}
+              onMouseLeave={() => setOpenDropdown(null)}
+            >
+              <Link
+                href="/schools"
+                className="text-sm font-medium text-foreground transition-colors hover:text-cccs-purple-accent"
+              >
+                Schools ▼
+              </Link>
+              {openDropdown === 'schools' && (
+                <div className="absolute top-full left-0 mt-2 w-56 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
+                  {navigationItems.schools.map((item) => (
+                    <Link
+                      key={item.name}
+                      href={item.href}
+                      className="flex items-center gap-3 px-4 py-2 text-sm text-gray-500 hover:bg-muted hover:text-cccs-purple-accent transition-colors"
+                    >
+                      <item.icon className="h-4 w-4" />
+                      {item.name}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            {/* Admissions */}
+            <div
+              className="relative"
+              onMouseEnter={() => setOpenDropdown('admissions')}
+              onMouseLeave={() => setOpenDropdown(null)}
+            >
+              <Link
+                href="/admissions"
+                className="text-sm font-medium text-foreground transition-colors hover:text-cccs-purple-accent"
+              >
+                Admissions ▼
+              </Link>
+              {openDropdown === 'admissions' && (
+                <div className="absolute top-full left-0 mt-2 w-56 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
+                  {navigationItems.admissions.map((item) => (
+                    <Link
+                      key={item.name}
+                      href={item.href}
+                      className="flex items-center gap-3 px-4 py-2 text-sm text-gray-500 hover:bg-muted hover:text-cccs-purple-accent transition-colors"
+                    >
+                      <item.icon className="h-4 w-4" />
+                      {item.name}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            {/* Resources */}
+            <div
+              className="relative"
+              onMouseEnter={() => setOpenDropdown('resources')}
+              onMouseLeave={() => setOpenDropdown(null)}
+            >
+              <Link
+                href="/resources"
+                className="text-sm font-medium text-foreground transition-colors hover:text-cccs-purple-accent"
+              >
+                Resources ▼
+              </Link>
+              {openDropdown === 'resources' && (
+                <div className="absolute top-full left-0 mt-2 w-56 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
+                  {navigationItems.resources.map((item) => (
+                    <Link
+                      key={item.name}
+                      href={item.href}
+                      className="flex items-center gap-3 px-4 py-2 text-sm text-gray-500 hover:bg-muted hover:text-cccs-purple-accent transition-colors"
+                    >
+                      <item.icon className="h-4 w-4" />
+                      {item.name}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            {/* Give Button - Red styling */}
             <a
               href="https://calvary-chapel-christian-school.myhelcim.com/hosted/?token=ac910d51f864624344578c"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-2 text-sm font-medium text-cccs-purple-primary border-2 border-cccs-purple-primary rounded-md hover:bg-cccs-purple-primary hover:text-white transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-2 text-sm font-medium text-red-600 border-2 border-red-600 rounded-md hover:bg-red-600 hover:text-white transition-colors"
             >
-              <Heart className="h-4 w-4" />
+              <Heart className="h-4 w-4 fill-red-600" />
               Give
             </a>
           </div>
@@ -87,24 +204,42 @@ export function Header() {
       {mobileMenuOpen && (
         <div className="lg:hidden mt-2 mx-4 bg-white/95 backdrop-blur-md rounded-2xl shadow-lg border border-border/20">
           <div className="space-y-1 px-4 pb-3 pt-2">
-            {navigation.map((item) => (
-              <Link
-                key={item.name}
-                href={item.href}
-                className="block rounded-md px-3 py-2 text-base font-medium text-foreground hover:bg-muted hover:text-cccs-purple-accent"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                {item.name}
-              </Link>
-            ))}
+            <Link
+              href="/"
+              className="block rounded-md px-3 py-2 text-base font-medium text-foreground hover:bg-muted hover:text-cccs-purple-accent"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Home
+            </Link>
+            <Link
+              href="/schools"
+              className="block rounded-md px-3 py-2 text-base font-medium text-foreground hover:bg-muted hover:text-cccs-purple-accent"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Schools
+            </Link>
+            <Link
+              href="/admissions"
+              className="block rounded-md px-3 py-2 text-base font-medium text-foreground hover:bg-muted hover:text-cccs-purple-accent"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Admissions
+            </Link>
+            <Link
+              href="/resources"
+              className="block rounded-md px-3 py-2 text-base font-medium text-foreground hover:bg-muted hover:text-cccs-purple-accent"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Resources
+            </Link>
             <a
               href="https://calvary-chapel-christian-school.myhelcim.com/hosted/?token=ac910d51f864624344578c"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 rounded-md px-3 py-2 text-base font-medium text-cccs-purple-primary hover:bg-muted"
+              className="flex items-center gap-2 rounded-md px-3 py-2 text-base font-medium text-red-600 hover:bg-muted"
               onClick={() => setMobileMenuOpen(false)}
             >
-              <Heart className="h-4 w-4" />
+              <Heart className="h-4 w-4 fill-red-600" />
               Give
             </a>
           </div>

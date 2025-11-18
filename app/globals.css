@@ -14,6 +14,7 @@
   --font-family-primary: var(--font-inter);
   --font-family-heading: var(--font-poppins);
   --font-family-accent: var(--font-dm-sans);
+  --font-family-condensed: var(--font-anton);
 
   /* CCCS Breakpoints */
   --breakpoint-cccs-tablet: 810px;
@@ -139,5 +140,16 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
   }
 }
