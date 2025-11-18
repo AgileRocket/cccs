@@ -1,5 +1,4 @@
 import { Metadata } from "next";
-import { HeroSection } from "@/components/ui/hero-section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
 
@@ -11,22 +10,19 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
-      {/* Hero Section */}
-      <HeroSection
-        backgroundImage="/admissions/Apply/calvary-080.jpg"
-        className="h-[40vh]"
-      >
-        <div className="container mx-auto px-4 py-20">
-          <div className="max-w-4xl mx-auto text-white">
-            <h1 className="text-5xl md:text-6xl font-heading font-bold">
+      {/* Page Header */}
+      <section className="bg-gradient-to-br from-cccs-purple-primary to-cccs-purple-accent py-20">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto text-white text-center">
+            <h1 className="text-5xl md:text-6xl font-heading font-bold mb-4">
               Contact Us
             </h1>
-            <p className="text-xl md:text-2xl mt-4">
+            <p className="text-xl md:text-2xl">
               We&apos;d love to hear from you
             </p>
           </div>
         </div>
-      </HeroSection>
+      </section>
 
       {/* Contact Information */}
       <section className="py-20 bg-white">
