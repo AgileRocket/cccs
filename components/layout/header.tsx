@@ -54,19 +54,20 @@ export function Header() {
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-4">
         <div className="flex h-20 items-center justify-between bg-white/90 backdrop-blur-md rounded-2xl shadow-lg px-6 border border-border/20">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3">
+          <Link href="/" className="flex items-center gap-2 sm:gap-3">
             <Image
               src="/ccs_logo.png"
               alt="CCCS Warriors Shield"
               width={96}
               height={80}
               priority
+              className="w-12 h-10 sm:w-16 sm:h-14 md:w-20 md:h-16 lg:w-24 lg:h-20"
             />
-            <div className="flex flex-col justify-center items-center">
-              <span className="uppercase" style={{ fontFamily: 'var(--font-anton)', fontSize: '34px', color: '#43274A', letterSpacing: '0.05em', lineHeight: '1em', fontWeight: 400 }}>
+            <div className="flex flex-col justify-center items-start sm:items-center">
+              <span className="uppercase" style={{ fontFamily: 'var(--font-anton)', fontSize: 'clamp(12px, 3vw, 34px)', color: '#43274A', letterSpacing: '0.05em', lineHeight: '1em', fontWeight: 400 }}>
                 Calvary Christian School
               </span>
-              <span className="font-heading font-normal uppercase" style={{ fontSize: '18px', color: '#2D2030', letterSpacing: '-0.03em', lineHeight: '1em' }}>
+              <span className="font-heading font-normal uppercase hidden sm:block" style={{ fontSize: 'clamp(10px, 1.5vw, 18px)', color: '#2D2030', letterSpacing: '-0.03em', lineHeight: '1em' }}>
                 Love God • Love People • Love Out Loud
               </span>
             </div>
