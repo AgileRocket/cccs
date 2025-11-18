@@ -34,6 +34,7 @@ export default function ElementaryPage() {
       {data.welcome && (
         <SchoolWelcome
           videoSrc={data.welcome.videoSrc}
+          posterSrc={data.welcome.posterSrc}
           paragraphs={data.welcome.paragraphs}
         />
       )}
