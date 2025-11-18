@@ -32,6 +32,22 @@ const navigationItems = {
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+  const [closeTimeout, setCloseTimeout] = useState<NodeJS.Timeout | null>(null);
+
+  const handleMouseEnter = (menu: string) => {
+    if (closeTimeout) {
+      clearTimeout(closeTimeout);
+      setCloseTimeout(null);
+    }
+    setOpenDropdown(menu);
+  };
+
+  const handleMouseLeave = () => {
+    const timeout = setTimeout(() => {
+      setOpenDropdown(null);
+    }, 200);
+    setCloseTimeout(timeout);
+  };
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
@@ -61,8 +77,8 @@ export function Header() {
             {/* Home */}
             <div
               className="relative"
-              onMouseEnter={() => setOpenDropdown('home')}
-              onMouseLeave={() => setOpenDropdown(null)}
+              onMouseEnter={() => handleMouseEnter('home')}
+              onMouseLeave={handleMouseLeave}
             >
               <Link
                 href="/"
@@ -89,8 +105,8 @@ export function Header() {
             {/* Schools */}
             <div
               className="relative"
-              onMouseEnter={() => setOpenDropdown('schools')}
-              onMouseLeave={() => setOpenDropdown(null)}
+              onMouseEnter={() => handleMouseEnter('schools')}
+              onMouseLeave={handleMouseLeave}
             >
               <Link
                 href="/schools"
@@ -117,8 +133,8 @@ export function Header() {
             {/* Admissions */}
             <div
               className="relative"
-              onMouseEnter={() => setOpenDropdown('admissions')}
-              onMouseLeave={() => setOpenDropdown(null)}
+              onMouseEnter={() => handleMouseEnter('admissions')}
+              onMouseLeave={handleMouseLeave}
             >
               <Link
                 href="/admissions"
@@ -145,8 +161,8 @@ export function Header() {
             {/* Resources */}
             <div
               className="relative"
-              onMouseEnter={() => setOpenDropdown('resources')}
-              onMouseLeave={() => setOpenDropdown(null)}
+              onMouseEnter={() => handleMouseEnter('resources')}
+              onMouseLeave={handleMouseLeave}
             >
               <Link
                 href="/resources"
