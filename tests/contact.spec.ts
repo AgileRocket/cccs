@@ -143,12 +143,12 @@ test.describe('Contact Page', () => {
   });
 
   test('should have proper section structure', async ({ page }) => {
-    // Verify hero section exists
-    const heroSection = page.locator('section').first();
-    await expect(heroSection).toBeVisible();
+    // Verify header section exists
+    const headerSection = page.locator('section').first();
+    await expect(headerSection).toBeVisible();
 
-    // Verify contact information section exists
-    await expect(page.getByText('Get in Touch')).toBeVisible();
+    // Verify contact information cards exist
+    await expect(page.getByRole('heading', { name: 'Phone' })).toBeVisible();
 
     // Verify map section exists
     const mapSection = page.locator('section').last();

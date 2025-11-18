@@ -28,11 +28,7 @@ export default function ContactPage() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
-            <SectionHeading centered subtitle="We're here to help answer your questions">
-              Get in Touch
-            </SectionHeading>
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {/* Phone */}
               <div className="bg-white border border-border rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex flex-col items-center text-center">
