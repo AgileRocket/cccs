@@ -16,7 +16,7 @@ export function CurriculumGrid({ heading, categories, showLink = false, linkHref
           <SectionHeading centered>{heading}</SectionHeading>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
             {categories.map((category, index) => (
-              <div key={index}>
+              <div key={index} className="text-center">
                 <h3 className="text-xl font-heading font-bold text-cccs-purple-primary mb-3">
                   {category.title}
                 </h3>

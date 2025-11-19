@@ -25,15 +25,15 @@ export function SchoolGoals({ goals }: SchoolGoalsProps) {
               </p>
             </div>
 
-            {/* Right Side - Goals Grid */}
+            {/* Right Side - Goals Flexbox */}
             <div className="w-full md:w-3/5 flex justify-center">
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+              <div className="flex flex-wrap justify-center gap-4 md:gap-6 max-w-2xl">
                 {goals.map((goal, index) => (
                   <div
                     key={index}
                     className="text-center p-4 hover:bg-cccs-purple-light rounded-lg transition-colors"
                   >
-                    <h3 className="text-base md:text-lg font-heading font-semibold text-gray-900">
+                    <h3 className="text-base md:text-lg font-heading font-semibold text-gray-900 whitespace-nowrap">
                       {goal.text}
                     </h3>
                   </div>

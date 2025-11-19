@@ -21,6 +21,9 @@ import {
   Blocks,
   Layers,
   RefreshCw,
+  Presentation,
+  Hand,
+  Flag,
   type LucideIcon,
 } from "lucide-react";
 
@@ -298,21 +301,21 @@ export const jrHighData: SchoolPageData = {
     videoSrc: "/videos/jrhigh_compressed.mp4",
     posterSrc: "/videos/jrhigh-poster.jpg",
     paragraphs: [
-      "Welcome to CCCS Junior High, where we partner with families to guide students through the critical adolescent years with purpose and faith. During these formative years, students face unique challenges as they grow into young adults, and our mission is to provide a supportive community where they can discover their identity in Christ while developing strong character and academic excellence.",
-      "Our program combines rigorous academics with meaningful mentorship, creating an environment where students can ask questions, explore their faith, and develop the skills needed for high school and beyond. Through daily chapel, small group discipleship, and service opportunities, we help students navigate these years with confidence, grounded in biblical truth and surrounded by caring teachers and peers who encourage their growth.",
+      "At CCCS, our middle school program is dedicated to helping young men and women grow stronger in their walk with Christ. These transformative years are an essential time to nurture biblical wisdom, Christlike character, and godly friendships. By partnering with families, we provide a safe and supportive environment where students are encouraged to sharpen one another in their faith and deepen their relationship with Jesus.",
+      "Through accountability, discipleship, and positive peer influence, we prepare middle schoolers to stand firm in their beliefs while becoming leaders who reflect the love and teachings of Christ. Together, we equip them to navigate the challenges of adolescence with confidence and faith.",
     ],
   },
 
   goals: {
     items: [
-      { text: "Identity in Christ" },
-      { text: "Academic Excellence" },
-      { text: "Character Development" },
-      { text: "Spiritual Growth" },
-      { text: "Leadership Skills" },
-      { text: "Critical Thinking" },
-      { text: "Service & Compassion" },
-      { text: "Biblical Worldview" },
+      { text: "Christlike Character" },
+      { text: "Spiritual Strength" },
+      { text: "Biblical Wisdom" },
+      { text: "Godly Friendships" },
+      { text: "Accountability" },
+      { text: "Faith in Action" },
+      { text: "Positive Influence" },
+      { text: "Iron Sharpening Iron" },
     ],
   },
 
@@ -322,33 +325,87 @@ export const jrHighData: SchoolPageData = {
       "Junior high students face unique challenges as they grow into young adults. Our program provides strong academic rigor, meaningful mentorship, and a supportive community where students discover their identity in Christ while developing the skills and character needed for high school and beyond.",
   },
 
+  philosophy: {
+    heading: "CCS Curriculum Features a Traditional,\nWell-Balanced Core of Essential Subjects",
+    items: [
+      {
+        icon: Blocks,
+        title: "Building",
+        description: "Building Blocks of Proverbs",
+        details: ["Knowledge", "Understanding", "Wisdom"],
+      },
+      {
+        icon: Layers,
+        title: "Stacking",
+        description:
+          "All subjects are presented cumulatively, with each lesson building upon previously acquired knowledge and understanding.",
+      },
+      {
+        icon: Brain,
+        title: "Thinking",
+        description:
+          "Critical thinking, application, and analysis are stressed during the Junior High school years.",
+      },
+    ],
+  },
+
   features: {
     heading: "Junior High Distinctives",
     subtitle: "Supporting students through critical years",
     items: [
       {
+        icon: BookOpen,
+        title: "Spiritual Growth through Bible Study",
+        description:
+          "Provide a biblical foundation through Bible studies like Deep Roots and the Search for Significance, helping students apply God's wisdom to their daily lives and decisions. Encourage students to internalize and live out biblical principles.",
+      },
+      {
+        icon: BookOpen,
+        title: "Mastery of English Grammar and Writing",
+        description:
+          "Develop a deep understanding of grammar using, Excellence in Writing. Focus on sentence structure, parts of speech, punctuation, and advanced writing skills such as note-taking, outlining, formal essays, and critiques.",
+      },
+      {
+        icon: BookOpen,
+        title: "Literature Engagement",
+        description:
+          "Cultivate literary skills through reading and studying novels like The Hobbit, Johnny Tremain, and For God and His People. Students will analyze themes, character development, and moral lessons in literature while making connections to their Christian faith.",
+      },
+      {
+        icon: Globe,
+        title: "Understanding World History & Foundations of Modern Civilization",
+        description:
+          "Build a comprehensive understanding of world history through World Studies and The American Republic. Encourage students to understand historical events and their significance while appreciating God's hand in history and culture.",
+      },
+      {
         icon: Brain,
-        title: "Academic Challenge",
+        title: "Application of Mathematical Concepts",
         description:
-          "Rigorous college-prep curriculum with honors options prepares students for high school success. Advanced coursework in core subjects builds critical thinking and study skills.",
+          "Strengthen mathematical skills through courses like Saxon 8/7 and PreAlgebra, focusing on concepts such as problem-solving, equations, functions, graphing, and geometry. Help students develop the critical thinking required for more advanced math concepts.",
       },
       {
-        icon: Compass,
-        title: "Identity Formation",
+        icon: Sparkles,
+        title: "Scientific Inquiry and Biblical Worldview",
         description:
-          "Biblical worldview instruction helps students understand who they are in Christ. Daily chapel, small group discussions, and mentorship guide spiritual growth during these formative years.",
+          "Explore the wonders of God's creation through Life Science and Earth and Space Science, covering topics like cell biology, human anatomy, ecosystems, and the universe. Provide a biblical context for understanding scientific concepts, from genetics to the solar system.",
       },
       {
-        icon: Shield,
-        title: "Safe Community",
+        icon: BookOpen,
+        title: "Develop Writing and Research Skills",
         description:
-          "A supportive environment where students can ask questions, make mistakes, and grow. Strong anti-bullying culture and caring teachers create a place where every student belongs.",
+          "Foster research skills and the ability to write coherently and persuasively. Students will summarize, research, and write in multiple formats, including creative and formal essays, improving both their analytical and writing abilities.",
       },
       {
-        icon: Rocket,
-        title: "Leadership Development",
+        icon: Users,
+        title: "Personal and Academic Responsibility",
         description:
-          "Student government, ministry teams, and service projects help students discover their gifts and learn to lead with integrity and servant hearts.",
+          "Teach students to become responsible individuals who make informed decisions and understand the value of hard work and integrity. Foster personal growth through greater academic independence, critical thought, and self-reflection in their spiritual and academic journeys.",
+      },
+      {
+        icon: Blocks,
+        title: "Cumulative Learning",
+        description:
+          "Ensure that each subject builds upon previously acquired knowledge, allowing students to develop a deeper understanding over time. This method aligns with the educational principles of knowledge, understanding, and wisdom from Proverbs.",
       },
     ],
   },
@@ -391,7 +448,7 @@ export const jrHighData: SchoolPageData = {
 
   spiritualLife: {
     content:
-      "Spiritual life in junior high is about helping students own their faith during a critical developmental stage. Daily chapel services provide a space for worship, biblical teaching, and student-led ministry. Small group discipleship connects students with mentors who guide them through questions about faith, identity, and purpose. Through mission trips, service projects, and leadership opportunities, students learn to live out their faith authentically and develop a biblical worldview that will carry them through high school and beyond.",
+      "Junior high students grow spiritually through morning chapel worship led by staff and peers, building community and focusing hearts on Christ. Bible classes encourage exploration of Scripture and application of biblical truths, building a strong foundation for spiritual growth. Retreat days provide opportunities to deepen relationships with God and bond with classmates through worship, reflection, and fun activities. Love Out Loud projects teach compassion as students live out their faith through service that blesses the community. Class trips blend learning and faith, offering experiences that help students explore, grow spiritually, and build deeper friendships in meaningful ways.",
   },
 
   cta: {
@@ -415,21 +472,21 @@ export const highSchoolData: SchoolPageData = {
     videoSrc: "/videos/high_compressed.mp4",
     posterSrc: "/videos/high-poster.jpg",
     paragraphs: [
-      "Welcome to CCCS High School, where we prepare students for their next chapter with academic excellence, spiritual depth, and leadership development. Our college-prep program challenges students with rigorous coursework, AP classes, and real-world experiences while equipping them with a biblical worldview that will guide them throughout life.",
-      "Whether students are called to college, career, military, or ministry, our goal is to graduate warriors who are academically prepared, spiritually grounded, and ready to lead with integrity. Through partnerships with universities like GCU, JTED career programs, college counseling, and mission opportunities, we provide pathways for success in whatever God calls them to pursue.",
+      "Welcome to Calvary Chapel High School! Everything we do revolves around our relationship with Christ, relationships with others, and ministry to those within our community and beyond.",
     ],
   },
 
   goals: {
     items: [
-      { text: "College Readiness" },
-      { text: "Biblical Worldview" },
-      { text: "Leadership Excellence" },
-      { text: "Career Preparation" },
-      { text: "Spiritual Maturity" },
-      { text: "Critical Thinking" },
-      { text: "Servant Leadership" },
-      { text: "Global Perspective" },
+      { text: "Class Environment" },
+      { text: "Electives & Specials" },
+      { text: "Extra Curricular" },
+      { text: "Spiritual Component" },
+      { text: "Community" },
+      { text: "Outcomes" },
+      { text: "Safety & Security" },
+      { text: "CRT & False Teachings" },
+      { text: "Statement of Faith" },
     ],
   },
 
@@ -444,63 +501,93 @@ export const highSchoolData: SchoolPageData = {
     subtitle: "Preparing warriors for their next chapter",
     items: [
       {
-        icon: GraduationCap,
-        title: "College Preparation",
+        icon: Presentation,
+        title: "Class Environment",
         description:
-          "Rigorous AP and honors courses, SAT/ACT prep, college counseling, and partnerships with universities like GCU ensure students are ready for higher education.",
+          "Small, focused classrooms that foster individualized attention and academic growth.",
       },
       {
-        icon: Target,
-        title: "Career Pathways",
+        icon: Rocket,
+        title: "Electives & Specials",
         description:
-          "JTED career and technical education programs, internships, and career fairs help students explore vocational paths and gain real-world experience.",
-      },
-      {
-        icon: Globe,
-        title: "Biblical Worldview",
-        description:
-          "Apologetics, theology, and worldview training equip students to defend their faith and engage culture with wisdom, grace, and truth.",
+          "Diverse opportunities in arts, technology, and other areas to enrich learning beyond core subjects.",
       },
       {
         icon: Trophy,
-        title: "Leadership Excellence",
+        title: "Extra Curricular",
         description:
-          "Student government, National Honor Society, worship leadership, and service projects develop character and prepare students to lead with integrity.",
+          "Activities and clubs that build skills, character, and community through sports, arts, and service.",
+      },
+      {
+        icon: Sparkles,
+        title: "Spiritual Component",
+        description:
+          "A Christ-centered foundation integrated into academics, activities, and personal development.",
+      },
+      {
+        icon: Users,
+        title: "Community",
+        description:
+          "A supportive and close-knit environment built on shared faith and values.",
+      },
+      {
+        icon: Flag,
+        title: "Outcomes",
+        description:
+          "Graduates equipped with the knowledge, faith, and skills to excel in college, career, and life.",
+      },
+      {
+        icon: Shield,
+        title: "Safety & Security",
+        description:
+          "A secure, well-monitored campus ensuring a safe and welcoming environment for all students.",
+      },
+      {
+        icon: Hand,
+        title: "CRT & False Teachings",
+        description:
+          "Education focused on biblical truth, avoiding worldly ideologies that conflict with scripture.",
+      },
+      {
+        icon: Heart,
+        title: "Statement of Faith",
+        description:
+          "A clear declaration of the school's unwavering commitment to biblical principles and teachings.",
       },
     ],
   },
 
   curriculum: {
-    heading: "Rigorous Academics",
+    heading: "College & Career Readiness",
     categories: [
       {
-        title: "Core Courses",
+        title: "Core Academics",
         items: [
-          "Advanced English & Literature",
-          "Algebra II, Geometry, Pre-Calc",
-          "Biology, Chemistry, Physics",
-          "World History, US History, Gov't",
-          "Theology & Apologetics",
+          "English (4 credits)",
+          "Math (4 credits)",
+          "Science (3 credits)",
+          "Social Studies (3 credits)",
+          "Bible (4 credits)",
         ],
       },
       {
-        title: "Advanced Placement",
+        title: "College Pathways",
         items: [
-          "AP English Language & Comp",
-          "AP Calculus AB/BC",
-          "AP Biology & Chemistry",
-          "AP US History",
-          "Honors courses available",
+          "AZ HS Diploma Requirements",
+          "AZBOR College Competencies",
+          "CCHS Graduation Standards",
+          "State University Admissions",
+          "Scholarship Opportunities",
         ],
       },
       {
-        title: "Electives & Enrichment",
+        title: "Career & Technical Ed",
         items: [
-          "Fine Arts & Digital Media",
-          "Business & Economics",
-          "JTED Career Programs",
-          "Spanish & Foreign Language",
-          "Computer Science & Tech",
+          "Fine Arts & Career Electives",
+          "JTED Programs",
+          "Foreign Language (2 credits)",
+          "Economics & American Gov't",
+          "Senior Project & Electives",
         ],
       },
     ],
@@ -508,7 +595,7 @@ export const highSchoolData: SchoolPageData = {
 
   spiritualLife: {
     content:
-      "High school is where faith becomes deeply personal and students learn to defend what they believe. Through apologetics classes, theology courses, and worldview training, students develop a robust biblical foundation that prepares them to engage culture with wisdom and grace. Weekly chapel, student-led worship teams, and mission trips provide opportunities to lead, serve, and share their faith. Whether in the classroom, on the mission field, or in daily interactions, our high school students are equipped to be salt and light in whatever sphere God calls them to.",
+      "Every day begins with student-led worship and devotions, followed by Bible class where students study God's Word verse-by-verse. Throughout the year, students participate in quarterly retreats that include hikes, Christian University visits, and Day Camp for solid Biblical teaching. Each quarter also features worship nights where the community gathers for fellowship, praise, and time in God's Word. Students engage in week-long mission trips to share the Gospel and serve communities in need, as well as local outreach to help in times of crisis.",
   },
 
   cta: {

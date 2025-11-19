@@ -11,9 +11,10 @@ interface CurriculumPhilosophyProps {
   heading: string;
   items: PhilosophyItem[];
   showLink?: boolean;
+  linkHref?: string;
 }
 
-export function CurriculumPhilosophy({ heading, items, showLink = false }: CurriculumPhilosophyProps) {
+export function CurriculumPhilosophy({ heading, items, showLink = false, linkHref = "/schools/elementary/academics" }: CurriculumPhilosophyProps) {
   return (
     <section className="py-16 md:py-20 bg-white">
       <div className="container mx-auto px-4">
@@ -67,7 +68,7 @@ export function CurriculumPhilosophy({ heading, items, showLink = false }: Curri
           {showLink && (
             <div className="text-center mt-12">
               <a
-                href="/schools/elementary/academics"
+                href={linkHref}
                 className="inline-flex items-center gap-2 text-cccs-purple-primary hover:text-cccs-purple-accent font-semibold transition-colors"
               >
                 Learn More About Academics

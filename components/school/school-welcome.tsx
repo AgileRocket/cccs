@@ -28,7 +28,11 @@ export function SchoolWelcome({ videoSrc, posterSrc, paragraphs }: SchoolWelcome
             {paragraphs.map((paragraph, index) => (
               <p
                 key={index}
-                className="text-sm md:text-base text-gray-700 leading-relaxed"
+                className={`${
+                  paragraphs.length === 1
+                    ? "text-xl md:text-2xl lg:text-3xl"
+                    : "text-sm md:text-base"
+                } text-gray-700 leading-relaxed`}
               >
                 {paragraph}
               </p>
