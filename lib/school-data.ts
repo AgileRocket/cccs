@@ -129,28 +129,58 @@ export const elementaryData: SchoolPageData = {
     subtitle: "What makes our elementary program special",
     items: [
       {
-        icon: Heart,
-        title: "Nurturing Environment",
+        icon: BookOpen,
+        title: "Cumulative Learning",
         description:
-          "Small class sizes ensure every child receives individual attention and care. Our teachers know each student by name and nurture their unique gifts and abilities.",
+          "Ensure that each subject builds upon previously acquired knowledge, allowing students to develop a deeper understanding over time. This method aligns with the educational principles of knowledge, understanding, and wisdom from Proverbs.",
+      },
+      {
+        icon: Target,
+        title: "Emphasis on Core Subjects",
+        description:
+          "Provide a well-rounded education, focusing on essential subjects like Bible, English, Math, Reading, Science, and History, ensuring students receive well rounded education.",
       },
       {
         icon: BookOpen,
-        title: "Strong Academics",
+        title: "Focus on Phonics and Reading",
         description:
-          "Rigorous curriculum in reading, math, science, and social studies prepares students for future academic success while integrating biblical truth in every subject.",
+          "Teach phonics and reading with an emphasis on phonemic recognition, blending, fluency, and comprehension through Abeka, advancing to the Accelerated Reading program in older grades.",
       },
       {
-        icon: Users,
-        title: "Faith Formation",
+        icon: Heart,
+        title: "Structured Writing and Grammar",
         description:
-          "Daily Bible instruction, chapel services, and scripture memory help young hearts fall in love with Jesus and establish a foundation of faith.",
+          "Guide students in developing their writing and grammar skills using structured curricula like Simplify Writing and Excellence in Writing, focusing on sentence structure, parts of speech, and creative expression.",
+      },
+      {
+        icon: Brain,
+        title: "Mathematics Mastery",
+        description:
+          "Use Abeka Math across multiple grade levels to build a solid foundation in number sense, operations, problem-solving, and other mathematical concepts, ensuring students grasp key skills like fractions, decimals, and algebraic functions.",
+      },
+      {
+        icon: Shield,
+        title: "Biblical Knowledge and Application",
+        description:
+          "Teach Bible principles through the Word of God and Deep Roots Bible curricula, helping students understand and apply biblical truths while developing strong character rooted in God's Word.",
       },
       {
         icon: Sparkles,
-        title: "Creative Learning",
+        title: "Science Exploration",
         description:
-          "Art, music, physical education, and hands-on activities engage young minds and help students discover their God-given talents and interests.",
+          "Guide students in discovering God's creation through science curricula like Purposeful Design and Bob Jones, covering topics from ecosystems to the human body, and integrating Biblical truth in all areas.",
+      },
+      {
+        icon: BookOpen,
+        title: "Development of Reading Comprehension",
+        description:
+          "Foster reading comprehension by studying classic literature, historical figures, and stories from our amazing library on campus",
+      },
+      {
+        icon: Users,
+        title: "Well Rounded Students",
+        description:
+          "Provide a well rounded education by incorporating Special classes like Music, Art, Physical Education, Computers, American Sign Language, and Spanish.",
       },
     ],
   },
