@@ -10,9 +10,10 @@ interface PhilosophyItem {
 interface CurriculumPhilosophyProps {
   heading: string;
   items: PhilosophyItem[];
+  showLink?: boolean;
 }
 
-export function CurriculumPhilosophy({ heading, items }: CurriculumPhilosophyProps) {
+export function CurriculumPhilosophy({ heading, items, showLink = false }: CurriculumPhilosophyProps) {
   return (
     <section className="py-16 md:py-20 bg-white">
       <div className="container mx-auto px-4">
@@ -61,6 +62,21 @@ export function CurriculumPhilosophy({ heading, items }: CurriculumPhilosophyPro
               );
             })}
           </div>
+
+          {/* Optional Link */}
+          {showLink && (
+            <div className="text-center mt-12">
+              <a
+                href="/schools/elementary/academics"
+                className="inline-flex items-center gap-2 text-cccs-purple-primary hover:text-cccs-purple-accent font-semibold transition-colors"
+              >
+                Learn More About Academics
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          )}
         </div>
       </div>
     </section>
