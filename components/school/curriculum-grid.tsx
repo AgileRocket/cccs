@@ -4,9 +4,11 @@ import type { CurriculumCategory } from "@/lib/school-data";
 interface CurriculumGridProps {
   heading: string;
   categories: CurriculumCategory[];
+  showLink?: boolean;
+  linkHref?: string;
 }
 
-export function CurriculumGrid({ heading, categories }: CurriculumGridProps) {
+export function CurriculumGrid({ heading, categories, showLink = false, linkHref }: CurriculumGridProps) {
   return (
     <section className="py-20 bg-white">
       <div className="container mx-auto px-4">
@@ -26,6 +28,21 @@ export function CurriculumGrid({ heading, categories }: CurriculumGridProps) {
               </div>
             ))}
           </div>
+
+          {/* Optional Link */}
+          {showLink && linkHref && (
+            <div className="text-center mt-12">
+              <a
+                href={linkHref}
+                className="inline-flex items-center gap-2 text-cccs-purple-primary hover:text-cccs-purple-accent font-semibold transition-colors"
+              >
+                Learn More About Academics
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          )}
         </div>
       </div>
     </section>

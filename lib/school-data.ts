@@ -294,6 +294,28 @@ export const jrHighData: SchoolPageData = {
     posterSrc: "/videos/jrhigh-poster.jpg",
   },
 
+  welcome: {
+    videoSrc: "/videos/jrhigh_compressed.mp4",
+    posterSrc: "/videos/jrhigh-poster.jpg",
+    paragraphs: [
+      "Welcome to CCCS Junior High, where we partner with families to guide students through the critical adolescent years with purpose and faith. During these formative years, students face unique challenges as they grow into young adults, and our mission is to provide a supportive community where they can discover their identity in Christ while developing strong character and academic excellence.",
+      "Our program combines rigorous academics with meaningful mentorship, creating an environment where students can ask questions, explore their faith, and develop the skills needed for high school and beyond. Through daily chapel, small group discipleship, and service opportunities, we help students navigate these years with confidence, grounded in biblical truth and surrounded by caring teachers and peers who encourage their growth.",
+    ],
+  },
+
+  goals: {
+    items: [
+      { text: "Identity in Christ" },
+      { text: "Academic Excellence" },
+      { text: "Character Development" },
+      { text: "Spiritual Growth" },
+      { text: "Leadership Skills" },
+      { text: "Critical Thinking" },
+      { text: "Service & Compassion" },
+      { text: "Biblical Worldview" },
+    ],
+  },
+
   overview: {
     heading: "Growing in Faith, Character, and Knowledge",
     content:
@@ -367,6 +389,11 @@ export const jrHighData: SchoolPageData = {
     ],
   },
 
+  spiritualLife: {
+    content:
+      "Spiritual life in junior high is about helping students own their faith during a critical developmental stage. Daily chapel services provide a space for worship, biblical teaching, and student-led ministry. Small group discipleship connects students with mentors who guide them through questions about faith, identity, and purpose. Through mission trips, service projects, and leadership opportunities, students learn to live out their faith authentically and develop a biblical worldview that will carry them through high school and beyond.",
+  },
+
   cta: {
     heading: "Help Your Student Thrive",
     description:
@@ -382,6 +409,28 @@ export const highSchoolData: SchoolPageData = {
     grades: "Grades 9-12 • Ages 14-18",
     videoSrc: "/videos/high_compressed.mp4",
     posterSrc: "/videos/high-poster.jpg",
+  },
+
+  welcome: {
+    videoSrc: "/videos/high_compressed.mp4",
+    posterSrc: "/videos/high-poster.jpg",
+    paragraphs: [
+      "Welcome to CCCS High School, where we prepare students for their next chapter with academic excellence, spiritual depth, and leadership development. Our college-prep program challenges students with rigorous coursework, AP classes, and real-world experiences while equipping them with a biblical worldview that will guide them throughout life.",
+      "Whether students are called to college, career, military, or ministry, our goal is to graduate warriors who are academically prepared, spiritually grounded, and ready to lead with integrity. Through partnerships with universities like GCU, JTED career programs, college counseling, and mission opportunities, we provide pathways for success in whatever God calls them to pursue.",
+    ],
+  },
+
+  goals: {
+    items: [
+      { text: "College Readiness" },
+      { text: "Biblical Worldview" },
+      { text: "Leadership Excellence" },
+      { text: "Career Preparation" },
+      { text: "Spiritual Maturity" },
+      { text: "Critical Thinking" },
+      { text: "Servant Leadership" },
+      { text: "Global Perspective" },
+    ],
   },
 
   overview: {
@@ -455,6 +504,11 @@ export const highSchoolData: SchoolPageData = {
         ],
       },
     ],
+  },
+
+  spiritualLife: {
+    content:
+      "High school is where faith becomes deeply personal and students learn to defend what they believe. Through apologetics classes, theology courses, and worldview training, students develop a robust biblical foundation that prepares them to engage culture with wisdom and grace. Weekly chapel, student-led worship teams, and mission trips provide opportunities to lead, serve, and share their faith. Whether in the classroom, on the mission field, or in daily interactions, our high school students are equipped to be salt and light in whatever sphere God calls them to.",
   },
 
   cta: {
