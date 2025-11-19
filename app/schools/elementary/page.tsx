@@ -4,9 +4,12 @@ import { SchoolHero } from "@/components/school/school-hero";
 import { SchoolWelcome } from "@/components/school/school-welcome";
 import { SchoolGoals } from "@/components/school/school-goals";
 import { PhotoTickerSection } from "@/components/school/photo-ticker-section";
+import { CurriculumPhilosophy } from "@/components/school/curriculum-philosophy";
 import { FeatureGrid } from "@/components/school/feature-grid";
 import { CurriculumGrid } from "@/components/school/curriculum-grid";
 import { SchoolCTA } from "@/components/school/school-cta";
+import { SchoolSectionNav } from "@/components/school/school-section-nav";
+import { ScrollToTop } from "@/components/ui/scroll-to-top";
 import { elementaryData } from "@/lib/school-data";
 import { elementaryPhotos } from "@/lib/school-photo-config";
 
@@ -20,8 +23,20 @@ export default function ElementaryPage() {
   const data = elementaryData;
   const photos = elementaryPhotos;
 
+  const sections = [
+    { id: "academics", label: "Academics", iconName: "BookOpen" },
+    { id: "spiritual-life", label: "Spiritual Life", iconName: "Sparkles" },
+    { id: "events", label: "Events", iconName: "Calendar" },
+  ];
+
   return (
     <>
+      {/* Section Navigation - appears on scroll */}
+      <SchoolSectionNav sections={sections} />
+
+      {/* Scroll to Top Button */}
+      <ScrollToTop />
+
       {/* Hero Section with Video */}
       <SchoolHero
         title={data.hero.title}
@@ -29,6 +44,7 @@ export default function ElementaryPage() {
         grades={data.hero.grades}
         videoSrc={data.hero.videoSrc}
         posterSrc={data.hero.posterSrc}
+        sections={sections}
       />
 
       {/* Welcome Section - Video + Text */}
@@ -49,36 +65,56 @@ export default function ElementaryPage() {
       {/* Photo Ticker Row 2 - Different images, opposite direction */}
       <PhotoTickerSection imageSets={[photos.tickerRows[1]]} direction="left" />
 
-      {/* Key Features */}
+      {/* Elementary Distinctives */}
       <FeatureGrid
         heading={data.features.heading}
         subtitle={data.features.subtitle}
         features={data.features.items}
       />
 
-      {/* Curriculum Highlights */}
-      <CurriculumGrid
-        heading={data.curriculum.heading}
-        categories={data.curriculum.categories}
-      />
+      {/* Academics Section - Curriculum Philosophy */}
+      {data.philosophy && (
+        <div id="academics">
+          <CurriculumPhilosophy
+            heading={data.philosophy.heading}
+            items={data.philosophy.items}
+          />
+        </div>
+      )}
 
-      {/* Daily Life */}
-      {data.additionalSection && (
-        <section className="py-20 bg-cccs-purple-light">
+      {/* Spiritual Life Section */}
+      {data.spiritualLife && (
+        <section id="spiritual-life" className="py-20 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <SectionHeading centered>
-                {data.additionalSection.heading}
+                Spiritual Life
               </SectionHeading>
-              <div className="bg-white rounded-lg p-8 shadow-lg">
+              <div className="bg-gray-50 rounded-lg p-8 shadow-lg">
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  {data.additionalSection.content}
+                  {data.spiritualLife.content}
                 </p>
               </div>
             </div>
           </div>
         </section>
       )}
+
+      {/* Events Section - Placeholder */}
+      <section id="events" className="py-20 bg-cccs-purple-light">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <SectionHeading centered>
+              Events
+            </SectionHeading>
+            <div className="bg-white rounded-lg p-8 shadow-lg">
+              <p className="text-lg text-muted-foreground leading-relaxed text-center">
+                Events content coming soon.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* CTA Section */}
       <SchoolCTA

@@ -286,6 +286,13 @@
   will-change: transform;
 }
 
+/* Remove rounded bottom corners from header when section nav is visible */
+body.section-nav-visible header nav > div {
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+  border-bottom: none !important;
+}
+
 /* Respect user motion preferences for accessibility */
 @media (prefers-reduced-motion: reduce) {
   /* Disable photo ticker animations */

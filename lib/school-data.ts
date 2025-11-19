@@ -18,6 +18,9 @@ import {
   Target,
   Globe,
   Trophy,
+  Blocks,
+  Layers,
+  RefreshCw,
   type LucideIcon,
 } from "lucide-react";
 
@@ -30,6 +33,13 @@ export interface Feature {
 export interface CurriculumCategory {
   title: string;
   items: string[];
+}
+
+export interface PhilosophyItem {
+  icon: LucideIcon;
+  title: string;
+  description: string;
+  details?: string[];
 }
 
 export interface SchoolPageData {
@@ -67,10 +77,21 @@ export interface SchoolPageData {
     items: Feature[];
   };
 
+  // Curriculum Philosophy Section
+  philosophy?: {
+    heading: string;
+    items: PhilosophyItem[];
+  };
+
   // Curriculum Section
   curriculum: {
     heading: string;
     categories: CurriculumCategory[];
+  };
+
+  // Spiritual Life Section
+  spiritualLife?: {
+    content: string;
   };
 
   // Additional content (varies by school)
@@ -122,6 +143,30 @@ export const elementaryData: SchoolPageData = {
     heading: "Where Learning Comes Alive",
     content:
       "Our elementary program creates a nurturing environment where young students develop strong academic skills while growing in their relationship with Christ. Through engaging, hands-on learning experiences, we lay the groundwork for lifelong success in faith, character, and scholarship.",
+  },
+
+  philosophy: {
+    heading: "CCS Curriculum Features a Traditional,\nWell-Balanced Core of Essential Subjects",
+    items: [
+      {
+        icon: Blocks,
+        title: "Building",
+        description: "Building Blocks of Proverbs",
+        details: ["Knowledge", "Understanding", "Wisdom"],
+      },
+      {
+        icon: Layers,
+        title: "Stacking",
+        description:
+          "All subjects are presented cumulatively, with each lesson building upon previously acquired knowledge and understanding.",
+      },
+      {
+        icon: RefreshCw,
+        title: "Repetition",
+        description:
+          "Memorization, drills, repetition, and comprehension are emphasized in the lower grades.",
+      },
+    ],
   },
 
   features: {
@@ -219,6 +264,11 @@ export const elementaryData: SchoolPageData = {
         ],
       },
     ],
+  },
+
+  spiritualLife: {
+    content:
+      "At CCS, spiritual growth is woven into every day. Each morning begins with chapel—a time of student-led prayer, praise, and worship where our mission to love God, love people, and love out loud comes to life. In Bible classes, children learn foundational truths from God's Word through engaging stories, memory verses, and hands-on activities, building a lifelong relationship with Jesus. Through Love Out Loud projects, students serve their community and share God's love through hands-on outreach, learning the joy of giving and living out their faith in meaningful ways.",
   },
 
   additionalSection: {
