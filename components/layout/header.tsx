@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
-import { Menu, X, Heart, GraduationCap, FileText, Users, Phone, BookOpen, DollarSign, Lightbulb, School, Award, Briefcase, Globe } from "lucide-react";
+import { Menu, X, Heart, GraduationCap, FileText, Users, Phone, BookOpen, DollarSign, Lightbulb, School, Award, Briefcase, Globe, Pencil, PencilRuler } from "lucide-react";
 
 const navigationItems = {
   home: [
@@ -11,9 +11,9 @@ const navigationItems = {
     { name: "Contact Us", href: "/contact", icon: Phone },
   ],
   schools: [
-    { name: "Elementary", href: "/schools/elementary", icon: BookOpen },
-    { name: "Junior High", href: "/schools/jr-high", icon: GraduationCap },
-    { name: "High School", href: "/schools/high-school", icon: School },
+    { name: "Elementary", href: "/schools/elementary", icon: Pencil },
+    { name: "Junior High", href: "/schools/jr-high", icon: PencilRuler },
+    { name: "High School", href: "/schools/high-school", icon: GraduationCap },
   ],
   admissions: [
     { name: "Apply", href: "/admissions/apply", icon: FileText },
