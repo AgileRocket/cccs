@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
-import { Menu, X, Heart, GraduationCap, FileText, Users, Phone, BookOpen, DollarSign, Lightbulb, School, Award, Briefcase, Globe } from "lucide-react";
+import { Menu, X, Heart, GraduationCap, FileText, Users, Phone, BookOpen, DollarSign, Lightbulb, School, Award, Briefcase, Globe, Pencil, PencilRuler } from "lucide-react";
 
 const navigationItems = {
   home: [
@@ -11,9 +11,9 @@ const navigationItems = {
     { name: "Contact Us", href: "/contact", icon: Phone },
   ],
   schools: [
-    { name: "Elementary", href: "/schools/elementary", icon: BookOpen },
-    { name: "Junior High", href: "/schools/jr-high", icon: GraduationCap },
-    { name: "High School", href: "/schools/high-school", icon: School },
+    { name: "Elementary", href: "/schools/elementary", icon: Pencil },
+    { name: "Junior High", href: "/schools/jr-high", icon: PencilRuler },
+    { name: "High School", href: "/schools/high-school", icon: GraduationCap },
   ],
   admissions: [
     { name: "Apply", href: "/admissions/apply", icon: FileText },
@@ -111,12 +111,11 @@ export function Header() {
               onMouseEnter={() => handleMouseEnter('schools')}
               onMouseLeave={handleMouseLeave}
             >
-              <Link
-                href="/schools"
+              <button
                 className="text-sm font-medium text-foreground transition-colors hover:text-cccs-purple-accent"
               >
                 Schools ▼
-              </Link>
+              </button>
               {openDropdown === 'schools' && (
                 <div className="absolute top-full left-0 mt-2 w-56 bg-white rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
                   {navigationItems.schools.map((item) => (
@@ -230,13 +229,25 @@ export function Header() {
             >
               Home
             </Link>
-            <Link
-              href="/schools"
-              className="block rounded-md px-3 py-2 text-base font-medium text-foreground hover:bg-muted hover:text-cccs-purple-accent"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Schools
-            </Link>
+
+            {/* Schools Dropdown */}
+            <div className="space-y-1">
+              <div className="px-3 py-2 text-base font-medium text-foreground">
+                Schools
+              </div>
+              {navigationItems.schools.map((item) => (
+                <Link
+                  key={item.name}
+                  href={item.href}
+                  className="flex items-center gap-3 rounded-md px-6 py-2 text-sm text-gray-500 hover:bg-muted hover:text-cccs-purple-accent"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  <item.icon className="h-4 w-4" />
+                  {item.name}
+                </Link>
+              ))}
+            </div>
+
             <Link
               href="/admissions"
               className="block rounded-md px-3 py-2 text-base font-medium text-foreground hover:bg-muted hover:text-cccs-purple-accent"
