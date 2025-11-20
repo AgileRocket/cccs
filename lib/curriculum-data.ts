@@ -8,6 +8,111 @@ export interface CurriculumItem {
   details?: string;
 }
 
+export const jrHighCurriculum: CurriculumItem[] = [
+  {
+    id: "saxon-math-jh",
+    title: "Saxon - Math",
+    image: "/Schools/JrHigh/academics/1.webp",
+    category: "Math",
+    description: "",
+    goals: [],
+    details: `**Seventh Grade**
+
+Math 8 / 7
+
+A gentle Pre-Algebra text that continues to develop depth of knowledge and application of problem solving skills.
+
+**Eighth Grade**
+
+Algebra I (Saxon)
+
+Students will develop the understanding they need to resolve more complex problems and functions with this step-by-step course.
+
+Covers topics including: Signed numbers, exponents and roots, absolute value, equations and inequalities, scientific notations, unit conversions, polynomials, graphs, factoring, quadratic equations, direct and inverse variations, exponential growth, statistics, and probability.`
+  },
+  {
+    id: "bible-jh",
+    title: "Bible",
+    image: "/Schools/JrHigh/academics/2.webp",
+    category: "Bible",
+    description: "",
+    goals: [],
+    details: `**Seventh Grade**
+
+Junior High School years are a time when young people begin to make more and more decisions for themselves. This increasing freedom is accompanied by greater responsibility and higher expectations in many areas of life. This study will help young people master the principles that will help them live wisely and become more like Christ.
+
+**Eighth Grade**
+
+This study provides a basic introduction to the structure and themes of the Word of God. As students journey through this fast-moving survey, they will discover truths and applications that God placed in each book of the Bible. God's gracious work is clear—from creation to the cross to the consummation of time.`
+  },
+  {
+    id: "saxon-writing-jh",
+    title: "Saxon - Writing",
+    image: "/Schools/JrHigh/academics/3.webp",
+    category: "Writing",
+    description: "",
+    goals: [],
+    details: `**Seventh Grade**
+
+In Saxon Grammar, students will learn several parts of speech and how to use it. They will learn a well-defined system of classifying sentences, a clear and structured method for writing sentences, and learning strategies that will stay with them for life. Topics covered include types of sentences, capitalization, prepositions, punctuation, adjectives, pronouns, diagramming, adverbs, italics, quotation marks, interjections, and more.
+
+**Eighth Grade**
+
+In Excellence in Writing students will learn note taking and outlines, how to summarize from notes, how to write a narrative story, how to summarize a one source reference, how to write from pictures, how to write multiple library research reports, how to write creatively with structure, how to write a formal essay, and how to write a formal critique. Students will also learn how to apply what they learned in grammar to their writing.`
+  },
+  {
+    id: "literature-jh",
+    title: "Bob Jones / Novels / Abeka / Accelerated Reading",
+    image: "/Schools/JrHigh/academics/4.avif",
+    category: "Reading",
+    description: "",
+    goals: [],
+    details: `**Seventh Grade**
+
+Students will read and study the following novels: "The Hawk that Dare Not Hunt by Day", "The Hiding Place", "For God and His People", "My Side of the Mountain", and "Words by Heart"
+
+**Eighth Grade**
+
+Students will read and study the following novels: "Dead Heat", "The Hobbit", "Johnny Tremain", and "Weedflower".`
+  },
+  {
+    id: "science-jh",
+    title: "Science",
+    image: "/Schools/JrHigh/academics/5.avif",
+    category: "Science - Purposeful Design",
+    description: "",
+    goals: [],
+    details: `**Seventh Grade**
+
+Bob Jones Life Science
+
+Students will study cell biology, genetics, the history of life, microbiology, botany, zoology, ecology, and human anatomy and physiology, all within a biblical framework.
+
+**Eighth Grade**
+
+Earth and Space Science (Bob Jones)
+
+Students' Christian worldviews will be shaped and strengthened as they learn about tectonic processes, landforms and earth materials, fossils, the oceans and oceanography, rivers and lakes, the atmosphere, weather and storms, climate and environmentalism, the solar system, the universe and cosmology, and space science.`
+  },
+  {
+    id: "history-jh",
+    title: "History",
+    image: "/Schools/JrHigh/academics/6.webp",
+    category: "History",
+    description: "",
+    goals: [],
+    details: `**Seventh Grade**
+
+Bob Jones World Studies
+
+World Studies builds upon the sixth-grade study of ancient civilizations with more about the foundations of modern civilizations. Beginning with the growth of towns after the Dark Ages and continuing through the twentieth century, lessons present a historical, geographic, and thematic survey.
+
+**Eighth Grade**
+
+American Republic (Bob Jones) Students will unfold the history of the United States through richly detailed narrative and a colorful, engaging presentation. Starting with the discovery of the New World, students will trace the path of American history up to the present day. In addition to a historical account, students will learn the distinctiveness of American values and government, and learn the importance of understanding and appreciating United States history.`
+  }
+];
+
 export const elementaryCurriculum: CurriculumItem[] = [
   {
     id: "abeka-phonics-reading",
