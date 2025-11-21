@@ -1,6 +1,17 @@
 import { ApplicationJourney } from "./_components/application-journey/application-journey";
 import { PhotoTicker } from "./_components/shared/photo-ticker";
 import Image from "next/image";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Apply to CCCS | Calvary Chapel Christian School",
+  description: "Begin your journey with CCS by applying today! Partner with us in providing a Christ-centered education that nurtures faith, character, and academic excellence.",
+  openGraph: {
+    title: "Apply to CCCS",
+    description: "Start your application to Calvary Chapel Christian School - K-12 Christian education in Tucson, Arizona",
+    images: ["/graphics/photos/apply_hero_files/8vnxRajhXjATDDqssVwHAp1kLxg.jpg"],
+  },
+};
 
 export default function ApplyPage() {
   return (

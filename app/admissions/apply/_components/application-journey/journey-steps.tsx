@@ -30,12 +30,12 @@ export function JourneySteps() {
           {/* Heading */}
           <div className="text-center mb-16">
             <h2 className="text-[40px] md:text-[48px] font-heading font-bold text-cccs-gray-dark mb-4">
-              Let's get started.
+              Let&apos;s get started.
             </h2>
             <p className="text-lg text-gray-600 max-w-4xl mx-auto">
               We seek students who share our mission to Love God, Love People, and Love
               out Loud. Our enrollment process ensures CCHS is the right fit for your
-              student, fostering growth in our discipleship-centered culture. Here's a quick
+              student, fostering growth in our discipleship-centered culture. Here&apos;s a quick
               look at how it works!
             </p>
           </div>
@@ -81,15 +81,19 @@ export function JourneySteps() {
                       transitionDelay: isActive ? `${index * 30}ms` : '0ms'
                     }}
                   >
-                    <div
+                    <button
+                      type="button"
                       onClick={() => !isTransitioning && handleStepChange(step.number)}
                       className={`w-full text-left py-6 px-6 transition-all duration-300 relative group cursor-pointer ${
                         isActive
                           ? "border-l-4 border-cccs-purple-accent bg-white shadow-lg"
                           : isPast
                           ? "border-l-4 border-cccs-purple-primary/30 hover:bg-gray-100"
-                          : "border-l-4 border-gray-200 hover:bg-gray-100"
+                          : "border-l-4 border-cccs-purple-primary/30 hover:bg-gray-100"
                       } ${isTransitioning ? 'pointer-events-none' : ''}`}
+                      aria-pressed={isActive}
+                      aria-label={`Step ${step.number}: ${step.title}${isActive ? ' - Currently selected' : ' - Click to view details'}`}
+                      disabled={isTransitioning}
                     >
                       <div className="flex items-start gap-4">
                         <span
@@ -137,7 +141,7 @@ export function JourneySteps() {
                           )}
                         </div>
                       </div>
-                    </div>
+                    </button>
                   </div>
                 );
               })}
