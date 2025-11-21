@@ -32,13 +32,15 @@ export default function ApplyPage() {
             </div>
 
             {/* Join Our Community */}
-            <div className="text-center max-w-4xl mx-auto">
-              <h2 className="text-4xl md:text-5xl font-heading font-bold text-cccs-gray-dark mb-6">
-                Join Our Community
-              </h2>
-              <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
-                Begin your journey with CCS by applying today! Partner with us in providing a Christ-centered education that nurtures faith, character, and academic excellence.
-              </p>
+            <div className="bg-white rounded-full px-8 py-6 shadow-lg">
+              <div className="text-center max-w-4xl mx-auto">
+                <h2 className="text-[32px] font-heading font-semibold text-cccs-gray-dark mb-4">
+                  Join Our Community
+                </h2>
+                <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
+                  Begin your journey with CCS by applying today! Partner with us in providing a Christ-centered education that nurtures faith, character, and academic excellence.
+                </p>
+              </div>
             </div>
           </div>
         </div>
