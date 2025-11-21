@@ -25,24 +25,24 @@ export function ApplicationDialog({ open, onOpenChange }: ApplicationDialogProps
         <div className="space-y-3 py-4">
           <Button
             asChild
-            className="w-full bg-cccs-purple-primary hover:bg-cccs-purple-accent text-white py-6 text-base font-semibold"
+            className="w-full bg-cccs-purple-primary hover:bg-cccs-purple-accent text-white py-6 text-base font-semibold cursor-pointer"
           >
-            <a href="#" target="_blank" rel="noopener noreferrer">
+            <a href="#" target="_blank" rel="noopener noreferrer" className="cursor-pointer">
               K - 6th Application
             </a>
           </Button>
           <Button
             asChild
-            className="w-full bg-cccs-purple-primary hover:bg-cccs-purple-accent text-white py-6 text-base font-semibold"
+            className="w-full bg-cccs-purple-primary hover:bg-cccs-purple-accent text-white py-6 text-base font-semibold cursor-pointer"
           >
-            <a href="#" target="_blank" rel="noopener noreferrer">
+            <a href="#" target="_blank" rel="noopener noreferrer" className="cursor-pointer">
               7th - 12th Application
             </a>
           </Button>
           <Button
             onClick={() => onOpenChange(false)}
             variant="ghost"
-            className="w-full py-6 text-base font-semibold text-gray-600 hover:text-gray-800"
+            className="w-full py-6 text-base font-semibold text-gray-600 hover:text-gray-800 cursor-pointer"
           >
             Cancel
           </Button>
