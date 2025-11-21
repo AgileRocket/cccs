@@ -3,6 +3,7 @@ import { CTAButton } from "@/components/ui/cta-button";
 import { Calendar } from "lucide-react";
 import { ApplicationJourney } from "./_components/application-journey/application-journey";
 import { PhotoTicker } from "./_components/shared/photo-ticker";
+import Image from "next/image";
 
 export default function ApplyPage() {
   return (
@@ -18,13 +19,14 @@ export default function ApplyPage() {
 
             {/* Hero Image */}
             <div className="relative w-full aspect-video mb-12 rounded-2xl overflow-hidden shadow-2xl">
-              <div className="absolute inset-0 bg-gradient-to-br from-cccs-purple-primary/20 to-cccs-purple-accent/20 flex items-center justify-center">
-                <p className="text-muted-foreground text-center px-4">
-                  Hero image placeholder
-                  <br />
-                  <span className="text-sm">(Students working on laptops with "Faith Hope Love" sign)</span>
-                </p>
-              </div>
+              <Image
+                src="/graphics/photos/apply_hero_files/8vnxRajhXjATDDqssVwHAp1kLxg.jpg"
+                alt="CCCS students working on laptops in classroom with Faith, Hope, Love sign"
+                fill
+                className="object-cover"
+                priority
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"
+              />
             </div>
 
             {/* Join Our Community */}
