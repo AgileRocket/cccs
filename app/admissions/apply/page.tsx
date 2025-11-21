@@ -2,6 +2,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { CTAButton } from "@/components/ui/cta-button";
 import { Calendar } from "lucide-react";
 import { ApplicationJourney } from "./_components/application-journey/application-journey";
+import { PhotoTicker } from "./_components/shared/photo-ticker";
 
 export default function ApplyPage() {
   return (
@@ -38,6 +39,9 @@ export default function ApplyPage() {
           </div>
         </div>
       </section>
+
+      {/* Photo Ticker */}
+      <PhotoTicker />
 
       {/* Tour Section */}
       <section id="tour" className="py-20 bg-cccs-purple-light">
