@@ -293,12 +293,88 @@ body.section-nav-visible header nav > div {
   border-bottom: none !important;
 }
 
+/* Application Journey Animations - 60fps Optimized */
+@keyframes journey-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes journey-image-rotate-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.9) rotate(-8deg);
+  }
+  60% {
+    transform: scale(1.02) rotate(2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes journey-step-slide {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes journey-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Button hover effects */
+.btn-lift {
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.btn-lift:active {
+  transform: translateY(0);
+}
+
 /* Respect user motion preferences for accessibility */
 @media (prefers-reduced-motion: reduce) {
+  /* Disable all animations for users who prefer reduced motion */
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
   /* Disable photo ticker animations */
   .animate-scroll-right,
   .animate-scroll-left {
     animation: none !important;
+  }
+
+  /* Disable button hover effects */
+  .btn-lift:hover {
+    transform: none;
+    box-shadow: none;
   }
 
   @keyframes float1 {
