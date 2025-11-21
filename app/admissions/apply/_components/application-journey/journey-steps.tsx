@@ -81,16 +81,15 @@ export function JourneySteps() {
                       transitionDelay: isActive ? `${index * 30}ms` : '0ms'
                     }}
                   >
-                    <button
-                      onClick={() => handleStepChange(step.number)}
+                    <div
+                      onClick={() => !isTransitioning && handleStepChange(step.number)}
                       className={`w-full text-left py-6 px-6 transition-all duration-300 relative group cursor-pointer ${
                         isActive
                           ? "border-l-4 border-cccs-purple-accent bg-white shadow-lg"
                           : isPast
                           ? "border-l-4 border-cccs-purple-primary/30 hover:bg-gray-100"
                           : "border-l-4 border-gray-200 hover:bg-gray-100"
-                      }`}
-                      disabled={isTransitioning}
+                      } ${isTransitioning ? 'pointer-events-none' : ''}`}
                     >
                       <div className="flex items-start gap-4">
                         <span
@@ -138,7 +137,7 @@ export function JourneySteps() {
                           )}
                         </div>
                       </div>
-                    </button>
+                    </div>
                   </div>
                 );
               })}
