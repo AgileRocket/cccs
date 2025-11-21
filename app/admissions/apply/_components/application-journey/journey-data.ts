@@ -48,7 +48,7 @@ export const journeySteps: JourneyStep[] = [
     description:
       "If CCS is right for your student, print and complete our application via the Apply link.",
     icon: FileText,
-    imagePlaceholder: "/graphics/photos/apply_hero_files/BhywrQV25rPfOGla97KTLNVh4tk.jpg",
+    imagePlaceholder: "/graphics/photos/apply_2.avif",
     content: {
       overview:
         "If CCS is right for your student, print and complete our application via the Apply link. Submit it with the $50 non-refundable fee, and our Admissions Team will schedule a meeting with the Principal.",
@@ -65,7 +65,7 @@ export const journeySteps: JourneyStep[] = [
     description:
       "The placement test helps us understand your student's unique strengths and needs.",
     icon: ClipboardCheck,
-    imagePlaceholder: "/graphics/photos/apply_hero_files/Da3kSXlOGoQSwV3sfKDdC20gy4.jpg",
+    imagePlaceholder: "/graphics/photos/apply_3.webp",
     content: {
       overview:
         "The placement test helps us understand your student's unique strengths and needs, ensuring they are set up for success from the start. It's an important step in tailoring their educational journey at CCS!",
@@ -80,7 +80,7 @@ export const journeySteps: JourneyStep[] = [
     description:
       "After touring, students can join a Shadow Day to experience classes and see if CCS is the right fit.",
     icon: Users,
-    imagePlaceholder: "/graphics/photos/apply_hero_files/eLCcC3i3RHyx1vzMcrBEE2uwRs.jpg",
+    imagePlaceholder: "/graphics/photos/apply_4.webp",
     content: {
       overview:
         "After touring, students can join a Shadow Day to experience classes and see if CCS is the right fit. They'll be paired with a current student for up to half a day. Simply provide three preferred dates to schedule.",
@@ -95,7 +95,7 @@ export const journeySteps: JourneyStep[] = [
     description:
       "CCS is a covenant Christian school, enrolling families with a strong, visible relationship with Jesus Christ.",
     icon: GraduationCap,
-    imagePlaceholder: "/graphics/photos/apply_hero_files/HoQ1hBg9r1kNBZJ6NQlHyp6vjl4.jpg",
+    imagePlaceholder: "/graphics/photos/apply_5.webp",
     content: {
       overview:
         "CCS is a covenant Christian school, enrolling families with a strong, visible relationship with Jesus Christ. The family interview ensures a shared commitment to our spiritual mission. All household members should attend, and the admissions team will make a final decision afterward.",
@@ -110,7 +110,7 @@ export const journeySteps: JourneyStep[] = [
     description:
       "Welcome to the CCS family! Your student's first day marks the beginning of an exciting journey.",
     icon: PartyPopper,
-    imagePlaceholder: "/graphics/photos/apply_hero_files/QWcCVHaGgJO3go1SD6EaONFV0U.jpg",
+    imagePlaceholder: "/graphics/photos/apply_6.webp",
     content: {
       overview:
         "Welcome to the CCS family! Your student's first day marks the beginning of an exciting journey filled with faith, learning, and growth. We can't wait to see all they'll accomplish!",
