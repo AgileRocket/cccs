@@ -4,10 +4,12 @@ import { useState } from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { journeySteps } from "./journey-data";
+import { ApplicationDialog } from "./application-dialog";
 
 export function JourneySteps() {
   const [activeStep, setActiveStep] = useState(1);
   const [isTransitioning, setIsTransitioning] = useState(false);
+  const [showApplicationDialog, setShowApplicationDialog] = useState(false);
 
   const currentStep = journeySteps.find((step) => step.number === activeStep) || journeySteps[0];
 
@@ -126,12 +128,10 @@ export function JourneySteps() {
                               </p>
                               {step.content.actionText && (
                                 <Button
-                                  asChild
+                                  onClick={() => setShowApplicationDialog(true)}
                                   className="bg-cccs-purple-primary hover:bg-cccs-purple-accent text-white btn-lift transform transition-all duration-300"
                                 >
-                                  <a href={step.content.actionLink || "#"}>
-                                    {step.content.actionText}
-                                  </a>
+                                  {step.content.actionText}
                                 </Button>
                               )}
                             </div>
@@ -182,12 +182,10 @@ export function JourneySteps() {
                   </p>
                   {step.content.actionText && (
                     <Button
-                      asChild
+                      onClick={() => setShowApplicationDialog(true)}
                       className="bg-cccs-purple-primary hover:bg-cccs-purple-accent text-white w-full btn-lift"
                     >
-                      <a href={step.content.actionLink || "#"}>
-                        {step.content.actionText}
-                      </a>
+                      {step.content.actionText}
                     </Button>
                   )}
                 </div>
@@ -196,6 +194,12 @@ export function JourneySteps() {
           </div>
         </div>
       </div>
+
+      {/* Application Dialog */}
+      <ApplicationDialog
+        open={showApplicationDialog}
+        onOpenChange={setShowApplicationDialog}
+      />
     </section>
   );
 }
