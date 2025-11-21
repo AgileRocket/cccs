@@ -26,128 +26,95 @@ export interface JourneyStep {
 
 export const journeySteps: JourneyStep[] = [
   {
-    id: "learn",
+    id: "tour",
     number: 1,
-    title: "Learn About CCCS",
-    shortTitle: "Learn",
+    title: "Tour",
+    shortTitle: "Tour",
     description:
-      "Discover our Christ-centered mission, values, and educational approach",
-    icon: GraduationCap,
-    imagePlaceholder: "/images/placeholders/campus-overview.jpg",
-    content: {
-      overview:
-        "CCCS Warriors is a Christ-centered school dedicated to academic excellence and spiritual growth. We partner with families to educate the whole child.",
-      details: [
-        "Biblical worldview integrated across all subjects",
-        "Small class sizes with individualized attention",
-        "K-12 education on two beautiful campuses",
-        "Strong community of families and teachers",
-      ],
-      actionText: "Explore Our Mission",
-      actionLink: "/about",
-    },
-  },
-  {
-    id: "visit",
-    number: 2,
-    title: "Schedule a Campus Visit",
-    shortTitle: "Visit",
-    description:
-      "Tour our facilities, meet our teachers, and experience CCCS in person",
+      "The first step in enrollment is scheduling a tour by calling (520) 731-2100.",
     icon: Calendar,
-    imagePlaceholder: "/images/placeholders/campus-tour.jpg",
+    imagePlaceholder: "/graphics/photos/apply_hero_files/1PvKphUB646TJyRJoMGfnIaHU.jpg",
     content: {
       overview:
-        "We'd love to show you around! Experience our classrooms, meet our dedicated teachers, and see what makes CCCS Warriors special.",
-      details: [
-        "Personalized campus tours Monday-Friday",
-        "Meet with administrators and teachers",
-        "Observe classes in session",
-        "Ask questions about curriculum and programs",
-      ],
-      actionText: "Call to Schedule Tour",
-      actionLink: "tel:5207312100",
+        "The first step in enrollment is scheduling a tour by calling (520) 731-2100. We'll find a time that works for you and your student. The tour includes a walkthrough of our facility, a meeting with the Principal, and a chance to ask questions. Plan for about 30 minutes, and feel free to bring a Bible, notepad, and your questions.",
+      details: [],
     },
   },
   {
-    id: "apply",
-    number: 3,
-    title: "Submit Your Application",
-    shortTitle: "Apply",
+    id: "application",
+    number: 2,
+    title: "Application",
+    shortTitle: "Application",
     description:
-      "Complete our online application form to begin the enrollment process",
+      "If CCS is right for your student, print and complete our application via the Apply link.",
     icon: FileText,
-    imagePlaceholder: "/images/placeholders/application-form.jpg",
+    imagePlaceholder: "/graphics/photos/apply_hero_files/BhywrQV25rPfOGla97KTLNVh4tk.jpg",
     content: {
       overview:
-        "Ready to apply? Our simple online application takes about 10 minutes to complete. We'll reach out within 1-2 business days.",
-      details: [
-        "Fill out parent/guardian information",
-        "Provide student details and grade level",
-        "Share how you heard about CCCS",
-        "Ask any questions you may have",
-      ],
-      actionText: "Start Application Below",
-      actionLink: "#application-form",
+        "If CCS is right for your student, print and complete our application via the Apply link. Submit it with the $50 non-refundable fee, and our Admissions Team will schedule a meeting with the Principal.",
+      details: [],
+      actionText: "Get Application",
+      actionLink: "#",
+    },
+  },
+  {
+    id: "placement",
+    number: 3,
+    title: "Placement Test",
+    shortTitle: "Placement",
+    description:
+      "The placement test helps us understand your student's unique strengths and needs.",
+    icon: ClipboardCheck,
+    imagePlaceholder: "/graphics/photos/apply_hero_files/Da3kSXlOGoQSwV3sfKDdC20gy4.jpg",
+    content: {
+      overview:
+        "The placement test helps us understand your student's unique strengths and needs, ensuring they are set up for success from the start. It's an important step in tailoring their educational journey at CCS!",
+      details: [],
+    },
+  },
+  {
+    id: "shadow",
+    number: 4,
+    title: "Shadow Day",
+    shortTitle: "Shadow",
+    description:
+      "After touring, students can join a Shadow Day to experience classes and see if CCS is the right fit.",
+    icon: Users,
+    imagePlaceholder: "/graphics/photos/apply_hero_files/eLCcC3i3RHyx1vzMcrBEE2uwRs.jpg",
+    content: {
+      overview:
+        "After touring, students can join a Shadow Day to experience classes and see if CCS is the right fit. They'll be paired with a current student for up to half a day. Simply provide three preferred dates to schedule.",
+      details: [],
     },
   },
   {
     id: "interview",
-    number: 4,
+    number: 5,
     title: "Family Interview",
     shortTitle: "Interview",
     description:
-      "Meet with our admissions team to discuss your family's goals and expectations",
-    icon: Users,
-    imagePlaceholder: "/images/placeholders/family-interview.jpg",
+      "CCS is a covenant Christian school, enrolling families with a strong, visible relationship with Jesus Christ.",
+    icon: GraduationCap,
+    imagePlaceholder: "/graphics/photos/apply_hero_files/HoQ1hBg9r1kNBZJ6NQlHyp6vjl4.jpg",
     content: {
       overview:
-        "After receiving your application, we'll schedule a family interview to get to know you better and answer your questions.",
-      details: [
-        "Casual, friendly conversation (30-45 minutes)",
-        "Discuss your child's educational needs",
-        "Learn about CCCS programs and culture",
-        "Share your family's faith journey",
-      ],
+        "CCS is a covenant Christian school, enrolling families with a strong, visible relationship with Jesus Christ. The family interview ensures a shared commitment to our spiritual mission. All household members should attend, and the admissions team will make a final decision afterward.",
+      details: [],
     },
   },
   {
-    id: "review",
-    number: 5,
-    title: "Application Review",
-    shortTitle: "Review",
-    description: "Our team evaluates your application and determines next steps",
-    icon: ClipboardCheck,
-    imagePlaceholder: "/images/placeholders/review-process.jpg",
-    content: {
-      overview:
-        "Our admissions team carefully reviews each application to ensure CCCS is a good fit for your family's needs.",
-      details: [
-        "Comprehensive review of all application materials",
-        "Assessment of grade-level availability",
-        "Evaluation of family alignment with CCCS mission",
-        "Decision typically within 3-5 business days",
-      ],
-    },
-  },
-  {
-    id: "welcome",
+    id: "firstday",
     number: 6,
-    title: "Welcome to CCCS!",
-    shortTitle: "Welcome",
+    title: "First Day!",
+    shortTitle: "First Day",
     description:
-      "Complete enrollment and prepare for an amazing year at CCCS Warriors",
+      "Welcome to the CCS family! Your student's first day marks the beginning of an exciting journey.",
     icon: PartyPopper,
-    imagePlaceholder: "/images/placeholders/welcome-celebration.jpg",
+    imagePlaceholder: "/graphics/photos/apply_hero_files/QWcCVHaGgJO3go1SD6EaONFV0U.jpg",
     content: {
       overview:
-        "Congratulations! We're excited to welcome your family to the CCCS Warriors community. Here's what comes next.",
-      details: [
-        "Complete enrollment paperwork and tuition agreement",
-        "Submit health records and emergency contacts",
-        "Attend new family orientation",
-        "Meet your child's teacher before the first day",
-      ],
+        "Welcome to the CCS family! Your student's first day marks the beginning of an exciting journey filled with faith, learning, and growth. We can't wait to see all they'll accomplish!",
+      details: [],
     },
   },
 ];
