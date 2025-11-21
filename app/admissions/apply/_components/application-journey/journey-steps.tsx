@@ -81,13 +81,14 @@ export function JourneySteps() {
                   >
                     <button
                       onClick={() => handleStepChange(step.number)}
-                      className={`w-full text-left py-6 px-6 transition-all duration-300 relative group ${
+                      className={`w-full text-left py-6 px-6 transition-all duration-300 relative group cursor-pointer ${
                         isActive
                           ? "border-l-4 border-cccs-purple-accent bg-white shadow-lg"
                           : isPast
                           ? "border-l-4 border-cccs-purple-primary/30 hover:bg-gray-100"
                           : "border-l-4 border-gray-200 hover:bg-gray-100"
                       }`}
+                      disabled={isTransitioning}
                     >
                       <div className="flex items-start gap-4">
                         <span
