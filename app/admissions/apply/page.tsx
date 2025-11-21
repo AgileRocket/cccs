@@ -13,7 +13,7 @@ export default function ApplyPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             {/* APPLY Title */}
-            <h1 className="text-5xl md:text-7xl font-heading font-bold text-center mb-12 tracking-wide">
+            <h1 className="text-[50px] font-heading font-semibold text-center mb-12" style={{ letterSpacing: '-0.06em', lineHeight: '1em' }}>
               APPLY
             </h1>
 
