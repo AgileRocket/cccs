@@ -18,7 +18,7 @@ export default function ApplyPage() {
             </h1>
 
             {/* Hero Image */}
-            <div className="relative w-full aspect-video mb-12 rounded-2xl overflow-hidden shadow-2xl">
+            <div className="relative w-full h-56 md:h-72 lg:h-80 mb-12 rounded-2xl overflow-hidden shadow-2xl">
               <Image
                 src="/graphics/photos/apply_hero_files/8vnxRajhXjATDDqssVwHAp1kLxg.jpg"
                 alt="CCCS students working on laptops in classroom with Faith, Hope, Love sign"
