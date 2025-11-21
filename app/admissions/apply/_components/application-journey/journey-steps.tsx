@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { journeySteps } from "./journey-data";
@@ -8,6 +8,30 @@ import { ApplicationDialog } from "./application-dialog";
 
 export function JourneySteps() {
   const [activeStep, setActiveStep] = useState(1);
+
+  // Handle URL hash to set initial step (e.g., #apply-steps?step=2)
+  useEffect(() => {
+    const hash = window.location.hash;
+    if (hash.includes("apply-steps")) {
+      // Extract step parameter
+      if (hash.includes("step=")) {
+        const stepMatch = hash.match(/step=(\d+)/);
+        if (stepMatch) {
+          const step = parseInt(stepMatch[1], 10);
+          if (step >= 1 && step <= journeySteps.length) {
+            setActiveStep(step);
+          }
+        }
+      }
+      // Scroll to section after a brief delay for rendering
+      setTimeout(() => {
+        const element = document.getElementById("apply-steps");
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }, 100);
+    }
+  }, []);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [showApplicationDialog, setShowApplicationDialog] = useState(false);
 
@@ -24,7 +48,7 @@ export function JourneySteps() {
   };
 
   return (
-    <section className="py-20 bg-gray-50">
+    <section id="apply-steps" className="py-20 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
@@ -130,12 +154,15 @@ export function JourneySteps() {
                                 {step.content.overview}
                               </p>
                               {step.content.actionText && (
-                                <Button
-                                  onClick={() => setShowApplicationDialog(true)}
-                                  className="bg-cccs-purple-primary hover:bg-cccs-purple-accent text-white btn-lift transform transition-all duration-300"
+                                <button
+                                  onClick={(e) => {
+                                    e.stopPropagation();
+                                    setShowApplicationDialog(true);
+                                  }}
+                                  className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-cccs-purple-primary hover:bg-cccs-purple-accent text-white h-9 px-4 py-2 btn-lift transform transition-all duration-300"
                                 >
                                   {step.content.actionText}
-                                </Button>
+                                </button>
                               )}
                             </div>
                           )}
