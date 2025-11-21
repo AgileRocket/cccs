@@ -6,7 +6,7 @@ export default function ApplyPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="bg-cccs-purple-light py-12 md:py-20 mt-0">
+      <section className="bg-cccs-purple-light py-12 md:py-20 -mt-28 pt-28">
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             {/* APPLY Title */}
