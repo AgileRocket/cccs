@@ -17,16 +17,18 @@ export default function ApplyPage() {
               APPLY
             </h1>
 
-            {/* Hero Image */}
-            <div className="relative w-full h-56 md:h-72 lg:h-80 mb-12 rounded-2xl overflow-hidden shadow-2xl">
-              <Image
-                src="/graphics/photos/apply_hero_files/8vnxRajhXjATDDqssVwHAp1kLxg.jpg"
-                alt="CCCS students working on laptops in classroom with Faith, Hope, Love sign"
-                fill
-                className="object-cover"
-                priority
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"
-              />
+            {/* Hero Image - 800x450 (16:9 aspect ratio) */}
+            <div className="relative w-full max-w-4xl mx-auto mb-12 rounded-2xl overflow-hidden shadow-2xl">
+              <div className="relative w-full aspect-video">
+                <Image
+                  src="/graphics/photos/apply_hero_files/8vnxRajhXjATDDqssVwHAp1kLxg.jpg"
+                  alt="CCCS students working on laptops in classroom with Faith, Hope, Love sign"
+                  fill
+                  className="object-cover"
+                  priority
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 896px, 896px"
+                />
+              </div>
             </div>
 
             {/* Join Our Community */}
