@@ -6,7 +6,6 @@ import {
   Award,
   UserCircle,
   BookOpen,
-  GraduationCap as Diploma,
   Mail
 } from "lucide-react";
 import { Card } from "@/components/ui/card";
@@ -55,7 +54,7 @@ export default function AlumniPage() {
               {/* Text */}
               <div>
                 <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
-                  Congratulations on graduating from Calvary Chapel Christian School! As alumni, there are still many times you'll want to keep in touch with CCCS. This page contains a number of alumni resources as well as ways for you to keep connected with the CCCS Warriors family!
+                  Congratulations on graduating from Calvary Chapel Christian School! As alumni, there are still many times you&apos;ll want to keep in touch with CCCS. This page contains a number of alumni resources as well as ways for you to keep connected with the CCCS Warriors family!
                 </p>
               </div>
             </div>
