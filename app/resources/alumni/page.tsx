@@ -1,8 +1,16 @@
 import Image from "next/image";
 import type { Metadata } from "next";
-import { Award, Users, Mail, Heart, ExternalLink } from "lucide-react";
+import {
+  Scroll,
+  GraduationCap,
+  Award,
+  UserCircle,
+  BookOpen,
+  GraduationCap as Diploma,
+  Mail
+} from "lucide-react";
 import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
+import { IconTicker } from "./_components/icon-ticker";
 
 export const metadata: Metadata = {
   title: "Alumni | Calvary Chapel Christian School",
@@ -18,38 +26,36 @@ export default function AlumniPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="bg-cccs-purple-light pb-12 md:pb-20 -mt-28 pt-34 md:pt-38">
+      <section className="bg-white pb-12 md:pb-20 -mt-28 pt-34 md:pt-38">
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             <h1
               className="text-[50px] font-heading font-semibold text-center mb-12"
               style={{ letterSpacing: '-0.06em', lineHeight: '1em' }}
             >
-              ALUMNI
+              Alumni Resources
             </h1>
 
-            {/* Hero Image */}
-            <div className="relative w-full max-w-4xl mx-auto mb-12 rounded-2xl overflow-hidden shadow-2xl">
-              <div className="relative w-full aspect-video">
-                <Image
-                  src="/graphics/photos/alumni.avif"
-                  alt="CCCS Alumni community"
-                  fill
-                  className="object-cover"
-                  priority
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 896px, 896px"
-                />
+            {/* Hero Image and Text */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center mb-12">
+              {/* Image */}
+              <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl">
+                <div className="relative w-full aspect-video">
+                  <Image
+                    src="/graphics/photos/alumni.avif"
+                    alt="CCCS Alumni community"
+                    fill
+                    className="object-cover"
+                    priority
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                  />
+                </div>
               </div>
-            </div>
 
-            {/* Tagline */}
-            <div className="bg-white rounded-full px-8 py-6 shadow-lg">
-              <div className="text-center max-w-4xl mx-auto">
-                <h2 className="text-[32px] font-heading font-semibold text-cccs-gray-dark mb-4">
-                  Once a Warrior, Always a Warrior
-                </h2>
+              {/* Text */}
+              <div>
                 <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
-                  Stay connected with your CCCS family and continue making an impact in your community.
+                  Congratulations on graduating from Calvary Chapel Christian School! As alumni, there are still many times you'll want to keep in touch with CCCS. This page contains a number of alumni resources as well as ways for you to keep connected with the CCCS Warriors family!
                 </p>
               </div>
             </div>
@@ -57,8 +63,175 @@ export default function AlumniPage() {
         </div>
       </section>
 
-      {/* Alumni Network Section */}
+      {/* Icon Ticker */}
+      <IconTicker />
+
+      {/* Three Column Cards Section */}
       <section className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {/* Transcripts Card */}
+              <Card className="p-8">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="p-3 bg-blue-100 rounded-lg">
+                    <Scroll className="h-8 w-8 text-blue-600" />
+                  </div>
+                  <h3 className="text-2xl font-heading font-semibold">
+                    Transcripts
+                  </h3>
+                </div>
+
+                <div className="space-y-4 text-foreground/80">
+                  <div>
+                    <p className="mb-2">
+                      <span className="font-semibold">Unofficial:</span> Prepared within 1-3 days, then printed or emailed as needed.
+                    </p>
+                  </div>
+
+                  <div>
+                    <p className="mb-2">
+                      <span className="font-semibold">Official:</span> Transcripts are mailed directly to requesting employers or universities, usually within a week.
+                    </p>
+                  </div>
+
+                  <div className="pt-4 border-t">
+                    <p className="text-sm">
+                      For copies, fill out the{" "}
+                      <a
+                        href="#"
+                        className="text-cccs-purple-accent hover:underline font-medium"
+                      >
+                        Transcript Request Form
+                      </a>{" "}
+                      and submit it in person or by email.
+                    </p>
+                  </div>
+                </div>
+              </Card>
+
+              {/* Graduation Ceremony Card */}
+              <Card className="p-8">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="p-3 bg-purple-100 rounded-lg">
+                    <GraduationCap className="h-8 w-8 text-purple-600" />
+                  </div>
+                  <h3 className="text-2xl font-heading font-semibold">
+                    Graduation Ceremony
+                  </h3>
+                </div>
+
+                <div className="space-y-3 text-foreground/80">
+                  <p className="mb-4">
+                    Graduation ceremonies are archived on the school's YouTube page.
+                  </p>
+
+                  <div className="max-h-48 overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-cccs-purple-primary/20 scrollbar-track-transparent">
+                    <ul className="space-y-2">
+                      <li className="flex items-start gap-2">
+                        <span className="text-cccs-purple-primary mt-1">•</span>
+                        <a
+                          href="https://www.youtube.com/watch?v=6Be3GPL8HSg"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-cccs-purple-accent hover:underline"
+                        >
+                          Class of 2025 Graduation
+                        </a>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <span className="text-cccs-purple-primary mt-1">•</span>
+                        <a
+                          href="https://www.youtube.com/watch?v=JlNHJcBrgHE"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-cccs-purple-accent hover:underline"
+                        >
+                          Class of 2024 Graduation
+                        </a>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <span className="text-cccs-purple-primary mt-1">•</span>
+                        <a
+                          href="https://www.youtube.com/watch?v=pIYblSdRoXk&t=1s"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-cccs-purple-accent hover:underline"
+                        >
+                          Class of 2023 Graduation
+                        </a>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <span className="text-cccs-purple-primary mt-1">•</span>
+                        <a
+                          href="https://www.youtube.com/watch?v=63shz6qgBHI"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-cccs-purple-accent hover:underline"
+                        >
+                          Class of 2022 Graduation
+                        </a>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <span className="text-cccs-purple-primary mt-1">•</span>
+                        <a
+                          href="https://www.youtube.com/watch?v=GSPo7f1JvfY"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-cccs-purple-accent hover:underline"
+                        >
+                          Class of 2021 Graduation
+                        </a>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <span className="text-cccs-purple-primary mt-1">•</span>
+                        <a
+                          href="https://www.youtube.com/watch?v=f2rswLKHzAY"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-cccs-purple-accent hover:underline"
+                        >
+                          Class of 2020 Graduation
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </Card>
+
+              {/* Keep in Touch Card */}
+              <Card className="p-8">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="p-3 bg-indigo-100 rounded-lg">
+                    <Mail className="h-8 w-8 text-indigo-600" />
+                  </div>
+                  <h3 className="text-2xl font-heading font-semibold">
+                    Keep in Touch
+                  </h3>
+                </div>
+
+                <div className="space-y-4 text-foreground/80">
+                  <p>
+                    From time to time, CCCS will reach out to you for various reasons. We also want to hear about the amazing things God is doing in your life! To make sure we have the most up to date contact information, please send us an email at:
+                  </p>
+
+                  <div className="pt-4">
+                    <a
+                      href="mailto:office@cccswarriors.org"
+                      className="text-cccs-purple-accent hover:underline text-lg font-medium"
+                    >
+                      office@cccswarriors.org
+                    </a>
+                  </div>
+                </div>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Original Content - Alumni Network Section */}
+      <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-[32px] font-heading font-semibold text-center mb-12">
@@ -69,7 +242,7 @@ export default function AlumniPage() {
               <Card className="p-6 text-center hover:shadow-lg transition-shadow">
                 <div className="flex justify-center mb-4">
                   <div className="p-4 bg-cccs-purple-light rounded-full">
-                    <Users className="h-8 w-8 text-cccs-purple-primary" />
+                    <UserCircle className="h-8 w-8 text-cccs-purple-primary" />
                   </div>
                 </div>
                 <h3 className="font-heading font-semibold text-xl mb-2">
@@ -99,7 +272,7 @@ export default function AlumniPage() {
               <Card className="p-6 text-center hover:shadow-lg transition-shadow">
                 <div className="flex justify-center mb-4">
                   <div className="p-4 bg-cccs-purple-light rounded-full">
-                    <Heart className="h-8 w-8 text-cccs-purple-primary" />
+                    <BookOpen className="h-8 w-8 text-cccs-purple-primary" />
                   </div>
                 </div>
                 <h3 className="font-heading font-semibold text-xl mb-2">
@@ -109,148 +282,6 @@ export default function AlumniPage() {
                   Support the next generation through mentorship, volunteering, or financial contributions.
                 </p>
               </Card>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Ways to Get Involved Section */}
-      <section className="py-20 bg-cccs-purple-light/30">
-        <div className="container mx-auto px-4">
-          <div className="max-w-6xl mx-auto">
-            <h2 className="text-[32px] font-heading font-semibold text-center mb-12">
-              Ways to Get Involved
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {/* Mentor Students */}
-              <Card className="p-8">
-                <h3 className="font-heading font-semibold text-xl mb-4 text-cccs-purple-primary">
-                  Mentor Current Students
-                </h3>
-                <p className="text-foreground/80 mb-4">
-                  Share your experience and wisdom with students preparing for college and career. Your guidance can make a lasting difference.
-                </p>
-                <ul className="space-y-2 text-foreground/80">
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>Career Day presentations</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>College application advice</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>Industry insights and networking</span>
-                  </li>
-                </ul>
-              </Card>
-
-              {/* Attend Events */}
-              <Card className="p-8">
-                <h3 className="font-heading font-semibold text-xl mb-4 text-cccs-purple-primary">
-                  Attend Alumni Events
-                </h3>
-                <p className="text-foreground/80 mb-4">
-                  Reconnect with classmates and celebrate the CCCS community at special events throughout the year.
-                </p>
-                <ul className="space-y-2 text-foreground/80">
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>Homecoming celebrations</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>Class reunions</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>Special alumni gatherings</span>
-                  </li>
-                </ul>
-              </Card>
-
-              {/* Volunteer */}
-              <Card className="p-8">
-                <h3 className="font-heading font-semibold text-xl mb-4 text-cccs-purple-primary">
-                  Volunteer Your Time
-                </h3>
-                <p className="text-foreground/80 mb-4">
-                  Give back by volunteering at school events, supporting programs, or helping with special projects.
-                </p>
-                <ul className="space-y-2 text-foreground/80">
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>School events and activities</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>Athletic program support</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>Fundraising initiatives</span>
-                  </li>
-                </ul>
-              </Card>
-
-              {/* Financial Support */}
-              <Card className="p-8">
-                <h3 className="font-heading font-semibold text-xl mb-4 text-cccs-purple-primary">
-                  Financial Support
-                </h3>
-                <p className="text-foreground/80 mb-4">
-                  Help ensure future generations receive the same Christ-centered education that shaped your life.
-                </p>
-                <ul className="space-y-2 text-foreground/80 mb-4">
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>Scholarship funds</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>Facility improvements</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-cccs-purple-primary mt-1">•</span>
-                    <span>Program enhancements</span>
-                  </li>
-                </ul>
-                <a
-                  href="https://calvary-chapel-christian-school.myhelcim.com/hosted/?token=ac910d51f864624344578c"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Button variant="outline" className="w-full">
-                    Make a Gift
-                    <ExternalLink className="h-4 w-4 ml-2" />
-                  </Button>
-                </a>
-              </Card>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Stay Connected Section */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-[32px] font-heading font-semibold text-cccs-gray-dark mb-6">
-              Stay Connected
-            </h2>
-            <p className="text-lg md:text-xl text-foreground/80 leading-relaxed mb-8">
-              We'd love to hear from you! Update your contact information, share your accomplishments, or let us know how we can stay in touch.
-            </p>
-            <a href="mailto:office@cccswarriors.org?subject=Alumni%20Update">
-              <Button size="lg" className="inline-flex items-center gap-2 text-lg px-8 py-6">
-                <Mail className="h-5 w-5" />
-                Contact Us
-              </Button>
-            </a>
-            <div className="mt-8 text-muted-foreground">
-              <p className="mb-2">Have a story to share? We'd love to feature your success!</p>
-              <p className="text-sm">Email us at office@cccswarriors.org</p>
             </div>
           </div>
         </div>

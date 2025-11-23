@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
-import { Globe, Pizza, Building2, DollarSign, Ticket, FastForward, GraduationCap, Calendar, BookOpen, ClipboardList, Palette, ShoppingBag, FileText, ArrowRight } from "lucide-react";
+import { Pizza, Building2, DollarSign, FastForward, GraduationCap, Calendar, BookOpen, ClipboardList, Palette, ShoppingBag, FileText, ArrowRight } from "lucide-react";
+import { GoogleLogo, TrafficSignal } from "@phosphor-icons/react/dist/ssr";
 import { Card } from "@/components/ui/card";
 
 export const metadata: Metadata = {
@@ -73,7 +74,7 @@ export default function HSResourcesPage() {
               <Card className="p-8 hover:shadow-lg transition-shadow bg-gray-50 flex flex-col">
                 <div className="flex items-start gap-4 mb-6 flex-grow">
                   <div className="p-3 bg-blue-100 rounded-lg flex-shrink-0">
-                    <Globe className="h-8 w-8 text-blue-600" />
+                    <GoogleLogo className="h-8 w-8 text-blue-600" weight="bold" />
                   </div>
                   <div>
                     <h3 className="text-2xl font-heading font-semibold mb-3">
@@ -85,7 +86,7 @@ export default function HSResourcesPage() {
                   </div>
                 </div>
                 <a
-                  href="https://classroom.google.com"
+                  href="https://classroom.google.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-between w-full px-6 py-3 bg-white border-2 border-orange-400 text-foreground rounded-lg hover:bg-orange-50 transition-colors font-medium mt-auto"
@@ -190,7 +191,7 @@ export default function HSResourcesPage() {
               <Card className="p-8 hover:shadow-lg transition-shadow bg-white flex flex-col">
                 <div className="flex items-start gap-4 mb-6 flex-grow">
                   <div className="p-3 bg-green-100 rounded-lg flex-shrink-0">
-                    <Ticket className="h-8 w-8 text-green-600" />
+                    <TrafficSignal className="h-8 w-8 text-green-600" weight="bold" />
                   </div>
                   <div>
                     <h3 className="text-2xl font-heading font-semibold mb-3">
@@ -401,7 +402,7 @@ export default function HSResourcesPage() {
                   </div>
                 </div>
                 <a
-                  href="https://agilerocket.com/"
+                  href="https://calvary-chapel-christian-school.helcim.app/quick-order"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-between w-full px-6 py-3 bg-white border-2 border-orange-400 text-foreground rounded-lg hover:bg-orange-50 transition-colors font-medium mt-auto"
