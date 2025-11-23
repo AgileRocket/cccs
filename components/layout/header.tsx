@@ -25,7 +25,7 @@ const navigationItems = {
     { name: "HS Resources", href: "/resources/hs", icon: GraduationCap },
     { name: "Alumni", href: "/resources/alumni", icon: Award },
     { name: "Careers", href: "/resources/careers", icon: Briefcase },
-    { name: "Parent Portal", href: "/resources/parent-portal", icon: Globe },
+    { name: "Parent Portal", href: "https://portal.cccswarriors.org/", icon: Globe, external: true },
   ],
 };
 
@@ -172,16 +172,37 @@ export function Header() {
               </button>
               {openDropdown === 'resources' && (
                 <div className="absolute top-full left-0 mt-2 w-56 bg-white rounded-xl shadow-2xl border border-border/20 py-2" style={{ boxShadow: '0 10px 40px rgba(0, 0, 0, 0.2)' }}>
-                  {navigationItems.resources.map((item) => (
-                    <Link
-                      key={item.name}
-                      href={item.href}
-                      className="flex items-center gap-3 px-4 py-2 text-sm text-gray-500 hover:bg-muted hover:text-cccs-purple-accent transition-colors"
-                    >
-                      <item.icon className="h-4 w-4" />
-                      {item.name}
-                    </Link>
-                  ))}
+                  {navigationItems.resources.map((item) => {
+                    const isExternal = 'external' in item && item.external;
+                    const linkProps = isExternal
+                      ? { target: "_blank", rel: "noopener noreferrer" }
+                      : {};
+
+                    if (isExternal) {
+                      return (
+                        <a
+                          key={item.name}
+                          href={item.href}
+                          {...linkProps}
+                          className="flex items-center gap-3 px-4 py-2 text-sm text-gray-500 hover:bg-muted hover:text-cccs-purple-accent transition-colors"
+                        >
+                          <item.icon className="h-4 w-4" />
+                          {item.name}
+                        </a>
+                      );
+                    }
+
+                    return (
+                      <Link
+                        key={item.name}
+                        href={item.href}
+                        className="flex items-center gap-3 px-4 py-2 text-sm text-gray-500 hover:bg-muted hover:text-cccs-purple-accent transition-colors"
+                      >
+                        <item.icon className="h-4 w-4" />
+                        {item.name}
+                      </Link>
+                    );
+                  })}
                 </div>
               )}
             </div>
@@ -265,17 +286,39 @@ export function Header() {
             <div className="px-3 py-2">
               <p className="text-sm font-medium text-foreground mb-2">Resources</p>
               <div className="ml-4 space-y-2">
-                {navigationItems.resources.map((item) => (
-                  <Link
-                    key={item.name}
-                    href={item.href}
-                    className="flex items-center gap-3 text-sm text-gray-500 hover:text-cccs-purple-accent"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    <item.icon className="h-4 w-4" />
-                    {item.name}
-                  </Link>
-                ))}
+                {navigationItems.resources.map((item) => {
+                  const isExternal = 'external' in item && item.external;
+                  const linkProps = isExternal
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {};
+
+                  if (isExternal) {
+                    return (
+                      <a
+                        key={item.name}
+                        href={item.href}
+                        {...linkProps}
+                        className="flex items-center gap-3 text-sm text-gray-500 hover:text-cccs-purple-accent"
+                        onClick={() => setMobileMenuOpen(false)}
+                      >
+                        <item.icon className="h-4 w-4" />
+                        {item.name}
+                      </a>
+                    );
+                  }
+
+                  return (
+                    <Link
+                      key={item.name}
+                      href={item.href}
+                      className="flex items-center gap-3 text-sm text-gray-500 hover:text-cccs-purple-accent"
+                      onClick={() => setMobileMenuOpen(false)}
+                    >
+                      <item.icon className="h-4 w-4" />
+                      {item.name}
+                    </Link>
+                  );
+                })}
               </div>
             </div>
             <a
