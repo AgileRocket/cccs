@@ -7,7 +7,7 @@ import { Menu, X, Heart, GraduationCap, FileText, Users, Phone, BookOpen, Dollar
 
 const navigationItems = {
   home: [
-    { name: "Get To Know Us", href: "/about", icon: Users },
+    { name: "Get To Know Us", href: "/get-to-know-us", icon: Users },
     { name: "Contact Us", href: "/contact", icon: Phone },
   ],
   schools: [
