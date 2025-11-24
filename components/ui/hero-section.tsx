@@ -43,7 +43,7 @@ export function HeroSection({
           style={{
             backgroundImage: `url(${backgroundImage})`,
             backgroundSize: 'cover',
-            backgroundPosition: 'center top'
+            backgroundPosition: 'center 30%'
           }}
         />
       )}
