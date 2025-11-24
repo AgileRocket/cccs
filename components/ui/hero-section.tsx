@@ -39,8 +39,12 @@ export function HeroSection({
       {/* Background Image */}
       {backgroundImage && !backgroundVideo && (
         <div
-          className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: `url(${backgroundImage})` }}
+          className="absolute inset-0 z-0 bg-no-repeat"
+          style={{
+            backgroundImage: `url(${backgroundImage})`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center top'
+          }}
         />
       )}
 
