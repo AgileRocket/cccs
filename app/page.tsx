@@ -55,7 +55,7 @@ export default function Home() {
                     Because Jesus is real, we are a family of faith, fully engaged, allowing the Spirit to transform our students through learning that is Godly, relational, and reproducible.
                   </p>
                   <div className="pt-2">
-                    <CTAButton href="/about" variant="primary" size="lg">
+                    <CTAButton href="/get-to-know-us" variant="primary" size="lg">
                       Get to Know Us
                     </CTAButton>
                   </div>
