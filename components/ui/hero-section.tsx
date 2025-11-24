@@ -8,6 +8,7 @@ interface HeroSectionProps {
   backgroundVideo?: string;
   overlay?: boolean;
   centered?: boolean;
+  fixed?: boolean;
 }
 
 export function HeroSection({
@@ -17,10 +18,15 @@ export function HeroSection({
   backgroundVideo,
   overlay = true,
   centered = true,
+  fixed = false,
 }: HeroSectionProps) {
   return (
     <section
-      className={cn("relative w-full overflow-hidden", className)}
+      className={cn(
+        fixed ? "fixed top-0 left-0" : "relative",
+        "w-full overflow-hidden",
+        className
+      )}
       style={
         backgroundImage && !backgroundVideo
           ? { background: 'radial-gradient(ellipse at center, #d0bfdd 0%, #e0d5ea 40%, #f0ebf5 100%)' }
