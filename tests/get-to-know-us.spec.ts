@@ -19,9 +19,30 @@ test.describe('Get to Know Us Page', () => {
     // Hero section is visible, that's sufficient
   });
 
-  test('should display introduction section', async ({ page }) => {
-    await expect(page.getByRole('heading', { name: 'Meet Our Teachers' })).toBeVisible();
-    await expect(page.getByText(/Our dedicated staff is committed/)).toBeVisible();
+  test('should display Our Vision section', async ({ page }) => {
+    await expect(page.getByRole('heading', { name: 'Our Vision' })).toBeVisible();
+    await expect(page.getByText(/Because Jesus is real/)).toBeVisible();
+  });
+
+  test('should display School Culture section', async ({ page }) => {
+    await expect(page.getByRole('heading', { name: 'Love God, Love People, Love Out Loud' })).toBeVisible();
+    await expect(page.getByText('School Culture')).toBeVisible();
+  });
+
+  test('should display all 8 culture value cards', async ({ page }) => {
+    await expect(page.getByRole('heading', { name: 'Word and Worship' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Worship', exact: true })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Community & Unity' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Philosophy & Community' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Ethics & Sacrifice' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Grace & Formation' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Communication & Grace' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Wisdom & Understanding' })).toBeVisible();
+  });
+
+  test('should display Faculty section', async ({ page }) => {
+    await expect(page.getByRole('heading', { name: 'Faculty' })).toBeVisible();
+    await expect(page.getByText(/Here are our passionate educators/)).toBeVisible();
   });
 
   test('should display all 8 teacher cards on desktop', async ({ page }) => {
@@ -116,23 +137,6 @@ test.describe('Get to Know Us Page', () => {
     await expect(firstCard).toBeFocused();
   });
 
-  test('should display CTA section', async ({ page }) => {
-    // Just verify there are links to apply and contact pages
-    const links = await page.locator('a[href*="/admissions/apply"], a[href*="/contact"]').count();
-    expect(links).toBeGreaterThan(0);
-  });
-
-  test('should have working CTA links', async ({ page }) => {
-    // Check that links to apply and contact pages exist (at least one of each)
-    const applyLinks = page.locator('a[href="/admissions/apply"]');
-    const contactLinks = page.locator('a[href="/contact"]');
-
-    const applyCount = await applyLinks.count();
-    const contactCount = await contactLinks.count();
-
-    expect(applyCount).toBeGreaterThanOrEqual(1);
-    expect(contactCount).toBeGreaterThanOrEqual(1);
-  });
 
   test('should be mobile responsive - single column', async ({ page }) => {
     // Set mobile viewport
@@ -140,7 +144,7 @@ test.describe('Get to Know Us Page', () => {
 
     // Verify content is still visible
     await expect(page.locator('h1').first()).toBeVisible();
-    await expect(page.getByRole('heading', { name: 'Meet Our Teachers' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Faculty' })).toBeVisible();
 
     // Verify teacher cards are visible
     const teacherCards = page.locator('button[aria-label*="View"][aria-label*="profile"]');
@@ -152,7 +156,7 @@ test.describe('Get to Know Us Page', () => {
     await page.setViewportSize({ width: 768, height: 1024 });
 
     // Verify all content visible
-    await expect(page.getByRole('heading', { name: 'Meet Our Teachers' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Faculty' })).toBeVisible();
     const teacherCards = page.locator('button[aria-label*="View"][aria-label*="profile"]');
     await expect(teacherCards).toHaveCount(8);
   });
