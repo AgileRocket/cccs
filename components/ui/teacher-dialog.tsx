@@ -108,7 +108,7 @@ export function TeacherDialog({
               </h3>
               <a
                 href={`mailto:${teacher.email}`}
-                className="text-cccs-purple-accent hover:underline"
+                className="text-cccs-purple-accent hover:underline cursor-pointer"
               >
                 {teacher.email}
               </a>

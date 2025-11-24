@@ -23,7 +23,7 @@ export function TeacherCard({
     <button
       onClick={onClick}
       className={cn(
-        "group relative overflow-hidden rounded-lg transition-all duration-300 hover:shadow-2xl",
+        "group relative overflow-hidden rounded-lg transition-all duration-300 hover:shadow-2xl cursor-pointer",
         "w-full text-left focus:outline-none focus:ring-2 focus:ring-cccs-purple-primary focus:ring-offset-2",
         className
       )}
