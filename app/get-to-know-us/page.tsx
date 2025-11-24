@@ -1,7 +1,5 @@
 import { Metadata } from "next";
 import { HeroSection } from "@/components/ui/hero-section";
-import { SectionHeading } from "@/components/ui/section-heading";
-import { CTAButton } from "@/components/ui/cta-button";
 import { teachers } from "@/lib/people-data";
 import { TeacherGrid } from "./_components/teacher-grid";
 import { Book, HandHeart, Users, Handshake, Heart, Sprout, MessageCircle, Lightbulb } from "lucide-react";
@@ -186,29 +184,6 @@ export default function GetToKnowUsPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-7xl mx-auto">
             <TeacherGrid teachers={teachers} />
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-20 bg-cccs-purple-primary text-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-4xl md:text-5xl font-heading font-bold mb-6">
-              Join Our Community
-            </h2>
-            <p className="text-xl mb-8">
-              Experience the difference of a Christ-centered education where your
-              child can thrive spiritually, academically, and socially.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <CTAButton href="/admissions/apply" variant="secondary" size="lg">
-                Apply Now
-              </CTAButton>
-              <CTAButton href="/contact" variant="outline" size="lg">
-                Contact Us
-              </CTAButton>
-            </div>
           </div>
         </div>
       </section>
