@@ -19,7 +19,7 @@ export function HeroSection({
   centered = true,
 }: HeroSectionProps) {
   return (
-    <section className={cn("fixed top-0 left-0 w-full overflow-hidden", className)} style={{ height: '600px' }}>
+    <section className={cn("relative w-full overflow-hidden", className)}>
       {/* Background Video */}
       {backgroundVideo && (
         <div className="absolute inset-0 z-0">
