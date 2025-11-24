@@ -21,9 +21,11 @@ export function HeroSection({
   return (
     <section
       className={cn("relative w-full overflow-hidden", className)}
-      style={{
-        background: 'radial-gradient(ellipse at center, #d0bfdd 0%, #e0d5ea 40%, #f0ebf5 100%)'
-      }}
+      style={
+        backgroundImage && !backgroundVideo
+          ? { background: 'radial-gradient(ellipse at center, #d0bfdd 0%, #e0d5ea 40%, #f0ebf5 100%)' }
+          : undefined
+      }
     >
       {/* Background Video */}
       {backgroundVideo && (
