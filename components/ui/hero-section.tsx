@@ -48,7 +48,11 @@ export function HeroSection({
           style={{
             backgroundImage: `url(${backgroundImage})`,
             backgroundSize: 'contain',
-            backgroundPosition: 'center'
+            backgroundPosition: 'center',
+            WebkitMaskImage: 'linear-gradient(to right, transparent 0%, black 15%, black 85%, transparent 100%), linear-gradient(to bottom, black 0%, black 100%)',
+            WebkitMaskComposite: 'source-in',
+            maskImage: 'linear-gradient(to right, transparent 0%, black 15%, black 85%, transparent 100%), linear-gradient(to bottom, black 0%, black 100%)',
+            maskComposite: 'intersect'
           }}
         />
       )}
