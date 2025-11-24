@@ -19,7 +19,12 @@ export function HeroSection({
   centered = true,
 }: HeroSectionProps) {
   return (
-    <section className={cn("relative w-full overflow-hidden", className)}>
+    <section
+      className={cn("relative w-full overflow-hidden", className)}
+      style={{
+        background: 'radial-gradient(ellipse at center, #e8dff0 0%, #f5f0f8 40%, #ffffff 100%)'
+      }}
+    >
       {/* Background Video */}
       {backgroundVideo && (
         <div className="absolute inset-0 z-0">
