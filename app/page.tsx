@@ -11,7 +11,6 @@ export default function Home() {
       <HeroSection
         backgroundVideo="/home/hero_vid_compressed.mp4"
         centered={false}
-        fixed={true}
       >
         <div className="absolute right-0 top-1/2 -translate-y-1/2 pr-4 sm:pr-8 md:pr-16 lg:pr-24 z-30">
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-medium leading-[1.4] tracking-[-0.04em] text-left" style={{ color: '#43274A' }}>

@@ -8,7 +8,6 @@ interface HeroSectionProps {
   backgroundVideo?: string;
   overlay?: boolean;
   centered?: boolean;
-  fixed?: boolean;
 }
 
 export function HeroSection({
@@ -18,21 +17,9 @@ export function HeroSection({
   backgroundVideo,
   overlay = true,
   centered = true,
-  fixed = false,
 }: HeroSectionProps) {
   return (
-    <section
-      className={cn(
-        fixed ? "fixed top-0 left-0" : "relative",
-        "w-full overflow-hidden",
-        className
-      )}
-      style={
-        backgroundImage && !backgroundVideo
-          ? { background: 'radial-gradient(ellipse at center, #d0bfdd 0%, #e0d5ea 40%, #f0ebf5 100%)' }
-          : undefined
-      }
-    >
+    <section className={cn("fixed top-0 left-0 w-full overflow-hidden", className)} style={{ height: '600px' }}>
       {/* Background Video */}
       {backgroundVideo && (
         <div className="absolute inset-0 z-0">
@@ -52,16 +39,8 @@ export function HeroSection({
       {/* Background Image */}
       {backgroundImage && !backgroundVideo && (
         <div
-          className="absolute inset-0 z-0 bg-no-repeat"
-          style={{
-            backgroundImage: `url(${backgroundImage})`,
-            backgroundSize: 'contain',
-            backgroundPosition: 'center',
-            WebkitMaskImage: 'linear-gradient(to right, transparent 0%, black 15%, black 85%, transparent 100%), linear-gradient(to bottom, black 0%, black 100%)',
-            WebkitMaskComposite: 'source-in',
-            maskImage: 'linear-gradient(to right, transparent 0%, black 15%, black 85%, transparent 100%), linear-gradient(to bottom, black 0%, black 100%)',
-            maskComposite: 'intersect'
-          }}
+          className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: `url(${backgroundImage})` }}
         />
       )}
 
