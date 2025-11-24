@@ -136,7 +136,7 @@ export default function AboutPage() {
               See firsthand how we&apos;re transforming lives through Christ-centered education.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <CTAButton href="/admissions/apply#apply-steps" variant="secondary" size="lg">
+              <CTAButton href="/admissions/apply" variant="secondary" size="lg">
                 Schedule a Tour
               </CTAButton>
               <CTAButton href="/contact" variant="outline" size="lg">

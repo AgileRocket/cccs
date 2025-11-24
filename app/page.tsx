@@ -161,7 +161,7 @@ export default function Home() {
                 academically, and socially.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <CTAButton href="/admissions/apply#apply-steps" variant="primary" size="lg">
+                <CTAButton href="/admissions/apply" variant="primary" size="lg">
                   Apply Now
                 </CTAButton>
                 <CTAButton href="/contact" variant="secondary" size="lg">
