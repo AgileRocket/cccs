@@ -21,10 +21,10 @@ export default function GetToKnowUsPage() {
       >
         <div className="container mx-auto px-4 py-20">
           <div className="max-w-4xl mx-auto text-white">
-            <p className="text-xl md:text-2xl font-accent mb-4 tracking-wider">
+            <p className="text-xl md:text-2xl font-accent mb-4 tracking-wider" style={{ textShadow: '2px 2px 8px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.6)' }}>
               love god • love people • love out loud
             </p>
-            <h1 className="text-5xl md:text-6xl font-heading font-bold">
+            <h1 className="text-5xl md:text-6xl font-heading font-bold" style={{ textShadow: '3px 3px 10px rgba(0, 0, 0, 0.9), 0 0 25px rgba(0, 0, 0, 0.7)' }}>
               Get to Know Us
             </h1>
           </div>
