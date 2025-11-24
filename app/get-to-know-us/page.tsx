@@ -16,6 +16,7 @@ export default function GetToKnowUsPage() {
       <HeroSection
         backgroundImage="/graphics/photos/get_to_know_us/calvary-131.jpg"
         className="h-[600px] -mt-28"
+        overlay={false}
       >
         <div className="container mx-auto px-4 py-20">
           <div className="max-w-4xl mx-auto text-white">
