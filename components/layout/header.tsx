@@ -16,7 +16,7 @@ const navigationItems = {
     { name: "High School", href: "/schools/high-school", icon: GraduationCap },
   ],
   admissions: [
-    { name: "Apply", href: "/admissions/apply", icon: FileText },
+    { name: "Apply", href: "/admissions/apply#apply-steps", icon: FileText },
     { name: "Scholarships", href: "/admissions/scholarships", icon: DollarSign },
   ],
   resources: [
