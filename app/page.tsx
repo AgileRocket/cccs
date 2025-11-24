@@ -20,32 +20,6 @@ export default function Home() {
             <span className="block animate-[slideInRight_0.6s_ease-out_0.7s_both]">Reproducible</span>
           </h2>
         </div>
-
-        {/* Hero CTA Buttons */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 w-full max-w-2xl px-4">
-          <div className="bg-white rounded-full shadow-2xl overflow-hidden">
-            <div className="flex divide-x divide-gray-200">
-              <a
-                href="/admissions/apply#apply-steps"
-                className="flex-1 px-8 py-4 text-center font-heading font-semibold text-base md:text-lg text-gray-800 hover:bg-gray-50 transition-colors cursor-pointer"
-              >
-                TOUR
-              </a>
-              <a
-                href="/admissions/apply"
-                className="flex-1 px-8 py-4 text-center font-heading font-semibold text-base md:text-lg text-gray-800 hover:bg-gray-50 transition-colors cursor-pointer"
-              >
-                APPLY
-              </a>
-              <a
-                href="/contact"
-                className="flex-1 px-8 py-4 text-center font-heading font-semibold text-base md:text-lg text-gray-800 hover:bg-gray-50 transition-colors cursor-pointer"
-              >
-                CONTACT
-              </a>
-            </div>
-          </div>
-        </div>
       </HeroSection>
 
       {/* Foreground - All scrollable content starting 300px from top */}
