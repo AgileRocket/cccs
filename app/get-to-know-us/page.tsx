@@ -14,21 +14,42 @@ export default function GetToKnowUsPage() {
   return (
     <>
       {/* Hero Section */}
-      <HeroSection
-        backgroundImage="/graphics/photos/get_to_know_us/calvary-131.jpg"
-        className="h-[50vh]"
+      <section
+        className="relative w-full py-16 px-4"
+        style={{
+          background: 'radial-gradient(ellipse at center, #d0bfdd 0%, #e0d5ea 40%, #f0ebf5 100%)'
+        }}
       >
-        <div className="container mx-auto px-4 py-20">
-          <div className="max-w-4xl mx-auto text-white">
-            <p className="text-xl md:text-2xl font-accent mb-4 tracking-wider">
-              love god • love people • love out loud
-            </p>
-            <h1 className="text-5xl md:text-6xl font-heading font-bold">
-              Get to Know Us
-            </h1>
+        <div className="container mx-auto max-w-7xl">
+          <div className="relative rounded-2xl overflow-hidden" style={{ height: '500px' }}>
+            {/* Background Image */}
+            <div
+              className="absolute inset-0 bg-cover bg-center"
+              style={{
+                backgroundImage: 'url(/graphics/photos/get_to_know_us/calvary-131.jpg)',
+              }}
+            />
+
+            {/* Text Overlay */}
+            <div className="relative h-full flex items-center justify-center z-10">
+              <div className="text-center text-white px-4">
+                <p
+                  className="text-xl md:text-2xl font-accent mb-4 tracking-wider"
+                  style={{ textShadow: '2px 2px 8px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.6)' }}
+                >
+                  love god • love people • love out loud
+                </p>
+                <h1
+                  className="text-5xl md:text-6xl font-heading font-bold"
+                  style={{ textShadow: '3px 3px 10px rgba(0, 0, 0, 0.9), 0 0 25px rgba(0, 0, 0, 0.7)' }}
+                >
+                  Get to Know Us
+                </h1>
+              </div>
+            </div>
           </div>
         </div>
-      </HeroSection>
+      </section>
 
       {/* Introduction Section */}
       <section className="py-20 bg-white">
